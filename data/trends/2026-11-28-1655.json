@@ -1,0 +1,230 @@
+{
+  "tarih": "2026-11-28T16:56:19.045400+03:00",
+  "gundem": {
+    "maddeler": [
+      {
+        "konu": "1 Aralık Akaryakıt ÖTV Zammı",
+        "neden_simdi": "1 Aralık 2026'da benzin ve motorine ÖTV artışı geleceği ve tabelaların değişeceği haberi gündemde.",
+        "kanit": "Habertürk - https://www.haberturk.com/bilgi/foto/benzin-ve-motorine-cifte-zam-geliyor-1-aralik-ta-tabelalar-degisiyor-benzin-ve-motorin-ne-kadar-olacak-3930695",
+        "hook": "1 Aralık'ta benzin ve motorine dev zam geliyor, depo kaç TL'ye dolacak?",
+        "veri_ihtiyaci": "Benzin ve motorin litre fiyat artışları (4,15 TL ve 3,60 TL), yeni tahmini litre fiyatları (72-74 TL ve 88-90 TL)",
+        "guncellik": 10,
+        "son_dakika": true
+      },
+      {
+        "konu": "Fiat Grizzly ve Fastback Türkiye Fiyatları",
+        "neden_simdi": "Yeni model araçların Türkiye fiyat listesinin açıklanmasıyla otomobil pazarındaki başlangıç maliyetleri netleşti.",
+        "kanit": "Devlet Personel Alımı - https://devletpersonelalim.com/otomobil-haberleri/yeni-fiyatlari-1-499-000-tlden-8989h",
+        "hook": "Yeni SUV modeli Fiat Grizzly Türkiye'de kaç TL'den satışa çıktı?",
+        "veri_ihtiyaci": "Fiat Grizzly ve Fastback başlangıç fiyatı (1.499.000 TL), Kasım 2026 verileri",
+        "guncellik": 9,
+        "son_dakika": false
+      },
+      {
+        "konu": "Çalışanların Vergi Dilimi ve Asgari Ücret",
+        "neden_simdi": "Çalışanların gelir vergisi ilk diliminin 240 bin TL olacağı yönündeki düzenlemeler tartışılıyor.",
+        "kanit": "ERTV - https://www.ertv.com.tr/amp/calisanlarin-vergi-yuku-degisiyor-ilk-dilim-240-bin-t-oluyor/45908",
+        "hook": "2026'da çalışanların maaşından kesilen vergi dilimi nasıl değişiyor?",
+        "veri_ihtiyaci": "İlk vergi dilimi sınırı (240.000 TL), asgari ücret istisnası oranları",
+        "guncellik": 8,
+        "son_dakika": false
+      },
+      {
+        "konu": "BİM Aktüel Teknoloji Ürün Maliyeti",
+        "neden_simdi": "6 Aralık 2026 aktüel kataloğunda yer alan büyük ekran TV ve ses sistemleri fiyatları duyuruldu.",
+        "kanit": "Muğla Yeni Gün - https://www.muglayenigun.com/bim-6-aralik-2026-aktuel-katalogu-fiyat-listesi",
+        "hook": "Marketlerde satılan 65 inç QNED TV'nin peşin ve taksitli gerçek maliyeti ne?",
+        "veri_ihtiyaci": "LG 65 İnç TV (46.900 TL) ve Soundbar (4.250 TL) fiyatları",
+        "guncellik": 8,
+        "son_dakika": false
+      },
+      {
+        "konu": "Vergi ve SGK Borçlarında Tecil Faizi İndirimi",
+        "neden_simdi": "Resmi Gazete'de yayımlanan kararla tecil faiz oranlarının düşürülmesi borçluların maliyet hesabını değiştirdi.",
+        "kanit": "Ulusal Kanal - https://www.ulusal.com.tr/ekonomi/resmi-gazetede-yayimlandi-vergi-ve-sgk-borclarinda-yeni-donem-15105661",
+        "hook": "Vergi ve SGK borçlarındaki tecil faizi yüzde kaça düştü?",
+        "veri_ihtiyaci": "Yıllık tecil faizinin %39'dan %29'a düşmesi",
+        "guncellik": 8,
+        "son_dakika": true
+      },
+      {
+        "konu": "Samsun'da Su Fiyatlarına Zam",
+        "neden_simdi": "Yerel su tarifelerine gelen yeni zamlar Samsun gündeminde ilk sırada yer aldı.",
+        "kanit": "Samsun Halk Gazetesi (Facebook) - https://www.facebook.com/SamsunHedefHalkGazetesi/posts/samsunun-suyuna-zam-geldi-i%C5%9Fte-yeni-fiyat-listesihttpswwwhedefhalkcomsamsunda-su/1576069977876008",
+        "hook": "Samsun'da mesken su faturalarına ne kadar zam geldi?",
+        "veri_ihtiyaci": "Samsun güncel su metreküp fiyatları ve yeni tarifeler",
+        "guncellik": 7,
+        "son_dakika": false
+      },
+      {
+        "konu": "IMF'den Emekli Gelirleri Vergilendirme Önerisi",
+        "neden_simdi": "IMF'nin Türkiye raporunda yüksek emekli gelirlerinin vergilendirilmesi önerisi ekonomik tartışma yarattı.",
+        "kanit": "Hatay Son Dakika - https://www.asigazetesi.com/emekli-maaslarindan-vergi-mi-alinacak-imfden-yeni-oneri",
+        "hook": "Emekli maaşlarından vergi kesilmesi gündemde mi, rakamlar ne diyor?",
+        "veri_ihtiyaci": "IMF raporundaki üst gelir grubu emekli maaşı eşikleri ve önerilen oranlar",
+        "guncellik": 6,
+        "son_dakika": false
+      },
+      {
+        "konu": "Mevduat Faizi Dönemi Beklentisi",
+        "neden_simdi": "Bankalardaki mevduat faiz oranlarına yönelik yüzde 40 dönemi beklentileri yatırımcılar tarafından takip ediliyor.",
+        "kanit": "Borsa Gündem - https://www.haberturk.com",
+        "hook": "100 bin TL'nin aylık mevduat getirisi kasım sonunda ne kadar oldu?",
+        "veri_ihtiyaci": "Güncel mevduat faiz oranları ve net getiri hesaplamaları",
+        "guncellik": 7,
+        "son_dakika": false
+      }
+    ],
+    "ozet": "28 Kasım 2026'da Türkiye'nin ana gündemi akaryakıta gelmesi beklenen ÖTV zamları, yeni araç fiyatları, vergi dilimleri ve teknoloji ürün maliyetleri oldu. Araç sahipleri ve tüketiciler yeni ay öncesi ceplerine yansıyacak maliyetleri hesaplıyor."
+  },
+  "google_trends": [
+    {
+      "arama": "füze",
+      "hacim": "500+",
+      "haberler": [
+        "Husilerin saldırıları: Suudi başkenti Riyad'da neler oluor?",
+        "Suudi Arabistan ile Husilerden karşılıklı saldırılar"
+      ]
+    },
+    {
+      "arama": "cemil tugay",
+      "hacim": "200+",
+      "haberler": [
+        "Halk TV’de üçüncü dalga: İki gazeteci gözaltında",
+        "Halk TV'nin patronu Cafer Mahiroğlu'ndan Cemil Tugay açıklaması"
+      ]
+    },
+    {
+      "arama": "gaziantep amedspor",
+      "hacim": "1000+",
+      "haberler": [
+        "Gaziantep FK – Amedspor maçı ne zaman, saat kaçta, hangi kanalda? Süper Lig Gaziantep FK Amed Sportif Faaliyetler muhtemel 11'ler",
+        "Gaziantep FK, Süper Lig'de bugün Amed Sportif Faaliyetler'i konuk edecek"
+      ]
+    },
+    {
+      "arama": "ريال بتيس ضد رايو فاليكانو",
+      "hacim": "200+",
+      "haberler": [
+        "Real Betis vs Rayo Vallecano: Spanish La Liga stats & head-to-head",
+        "Betis-Rayo preview: Betis arrive with four injury absences"
+      ]
+    },
+    {
+      "arama": "mevduat faizi",
+      "hacim": "100+",
+      "haberler": [
+        "Bankada parası olanlar dikkat: Mevduat faizlerinde yüzde 40 dönemi kapıda!",
+        "TCMB’den Kritik Haber | Borsa Ne Olur | Yeni İflas Geldi - borsa ve gündem"
+      ]
+    },
+    {
+      "arama": "bursaspor",
+      "hacim": "5000+",
+      "haberler": [
+        "Vanspor-Bursaspor maçı ne zaman, saat kaçta, hangi kanalda? Maç yayın bilgileri",
+        "Van’ın rakibi Bursa: Muhtemel 11’ler belli oldu"
+      ]
+    },
+    {
+      "arama": "cooper flagg",
+      "hacim": "200+",
+      "haberler": [
+        "Cooper Flagg falls a block short of 5×5 as Mavericks clinch West’s top NBA Cup seed",
+        "NBA player of the night: Cooper Flagg, 34 points in Phoenix · SNA"
+      ]
+    },
+    {
+      "arama": "hertha berlin",
+      "hacim": "100+",
+      "haberler": [
+        "Five things to look out for on 2. Bundesliga Matchday 13",
+        "Hertha BSC vs Karlsruher SC live today: How to watch on TV and online"
+      ]
+    },
+    {
+      "arama": "wiktor nowak",
+      "hacim": "200+",
+      "haberler": [
+        "Chcą fortunę za reprezentanta Polski! Zgłasza się klub z Premier League",
+        "Wielkie kluby ustawiają się w kolejce po Wiktora Nowaka!"
+      ]
+    },
+    {
+      "arama": "dinamo kiev",
+      "hacim": "100+",
+      "haberler": [
+        "Viktor Kopiievskyi will referee the match Dynamo – Chornomorets",
+        "FC Dynamo Kiev vs Chornomorets head-to-head: 50 goals in 15 meetings since 2016"
+      ]
+    }
+  ],
+  "kaynaklar": [
+    {
+      "tur": "haber",
+      "baslik": "BENZİN VE MOTORİNE DEV ZAM YOLDA! Benzine, motorine indirim ya da zam var mı? Tabelalar 1 Aralık'ta değişiyor!",
+      "url": "https://www.cnnturk.com/ekonomi/galeri/benzin-ve-motorine-dev-zam-yolda-benzine-motorine-indirim-ya-da-zam-var-mi-tabelalar-1-aralikta-degisiyor-3499027",
+      "ozet": "BENZİN VE MOTORİNE DEV ZAM YOLDA! Benzine, motorine indirim ya da zam var mı? Tabelalar 1 Aralık'ta değişiyor!\nAkaryakıt fiyatlarında araç sahiplerini yakından ilgilendiren yeni bir zam gündeme geldi. Son dönemde yaşanan indirimlerin ardından bu kez Özel Tüketim Vergisi (ÖTV) düzenlemesiyle benzin ve motorin fiyatlarında artış bekleniyor. 1 Aralık 2026 tarihinde yürürlüğe girmesi ve pompa fiyatlarına yansıması öngörülen vergi artışı, sürücülerin gündeminde ilk sıralara yerleşti. Araç sahipleri, "
+    },
+    {
+      "tur": "haber",
+      "baslik": "Benzin ve motorine zam var mı, mazot ve benzin ne kadar olacak? 28 Kasım 2026 İstanbul, İzmir, Ankara güncel akaryakıt fiyatları - Güncel Haberler - Habertürk",
+      "url": "https://www.haberturk.com/bilgi/foto/benzin-ve-motorine-cifte-zam-geliyor-1-aralik-ta-tabelalar-degisiyor-benzin-ve-motorin-ne-kadar-olacak-3930695",
+      "ozet": "Benzin ve motorine çifte zam geliyor, 1 Aralık'ta tabelalar değişiyor: Benzin ve mazota ne kadar zam gelecek?\nAkaryakıt fiyatlarında araç sahiplerini yakından ilgilendiren yeni bir zam beklentisi gündeme geldi. Sektör kaynaklarından edinilen bilgilere göre 1 Aralık 2026 tarihinde benzin ve motorine ÖTV artışı yapılması bekleniyor. Beklenen düzenlemeyle benzinin litre fiyatına 4 lira 15 kuruş, motorinin litre fiyatına ise 3 lira 60 kuruş zam yansıması öngörülüyor. Peki, 1 Aralık'ta benzin ve moto"
+    },
+    {
+      "tur": "haber",
+      "baslik": "Araç sahipleri 1 Aralık'ta büyük bir zamla karşı karşıya kalacak",
+      "url": "https://www.sozcu.com.tr/arac-sahipleri-1-aralik-ta-buyuk-bir-zamla-karsi-karsiya-kalacak-p385023",
+      "ozet": "fiyat artışı gündeme geldi. litre fiyatına 4 lira 15 kuruş, fiyat artışı gündeme geldi. litre fiyatına 4 lira 15 kuruş, motorinin litre fiyatına … 68,40 TL"
+    },
+    {
+      "tur": "haber",
+      "baslik": "Akaryakıt fiyatlarına ÖTV zammı yolda",
+      "url": "https://www.enerjigunlugu.net/akaryakit-fiyatlarina-otv-zammi-yolda-70751h.htm",
+      "ozet": "Beklenen zamların gerçekleşmesi durumunda benzinin litre fiyatı 72–74 TL bandına, motorinin litre fiyatı ise 88–90 TL bandına yükselecek. Kasım ayı içerisinde"
+    },
+    {
+      "tur": "haber",
+      "baslik": "iPhone 18 serisi: yeni fiyat listesi",
+      "url": "https://zamin.uz/tr/teknoloji/228281-iphone-18-serisi-yeni-fiyat-listesi.html",
+      "ozet": "Aşağıda cihazların depolama kapasitesi, renk ve SIM kart yapılandırmasına göre fiyatları yer almaktadır. iPhone DUO. • 256 GB: $2699 • 512 GB: $3199 • 1 TB:"
+    },
+    {
+      "tur": "haber",
+      "baslik": "Fiat Grizzly ve Fastback Fiyat Listesi: Tüm Versiyonlar - Devlet Personel Alımı",
+      "url": "https://devletpersonelalim.com/otomobil-haberleri/yeni-fiat-grizzly-ve-fastback-turkiye-fiyatlari-1-499-000-tlden-8989h",
+      "ozet": "Yeni Fiat Grizzly ve Fastback Türkiye fiyatları açıklandı. Fiyatları: 1.499.000 TL'den … fiyatları 1 milyon 499 bin liradan başlıyor. Fastback 1 milyon 499 bin"
+    },
+    {
+      "tur": "haber",
+      "baslik": "Samsun Halk Gazetesi on Facebook: \"#Samsun'un suyuna zam geldi: İşte yeni fiyat listesi... https://www.hedefhalk.com/samsunda-suya-zam-…\"",
+      "url": "https://www.facebook.com/SamsunHedefHalkGazetesi/posts/samsunun-suyuna-zam-geldi-i%C5%9Fte-yeni-fiyat-listesihttpswwwhedefhalkcomsamsunda-su/1576069977876008",
+      "ozet": "Samsun Halk Gazetesi on Facebook: \"#Samsun'un suyuna zam geldi: İşte yeni fiyat listesi... \nSamsun'un suyuna zam geldi: İşte yeni fiyat listesi...\n\n[Image: May be an image of text]\nAuthor: Samsun Halk Gazetesi\nPosted: 2026-11-27T15:22:09+00:00\nShared link: \nLinks: , \nReactions: 7\nComment count: 10\nShares: 0\nPrivacy: Public\nComments\nMetin Aydin: Niye ki suyu nerden getiriyorlarmış yurt dışından alıyorlar suyu galiba allahım suyuna bari zam yapmayın\nArslan Arslan: Dünya da örneği varmı şu faturanı"
+    },
+    {
+      "tur": "haber",
+      "baslik": "BİM 6 Aralık 2026 Aktüel Kataloğu ve Tam Fiyat Listesi",
+      "url": "https://www.muglayenigun.com/bim-6-aralik-2026-aktuel-katalogu-fiyat-listesi",
+      "ozet": "BİM 6 Aralık 2026 aktüel ・ fiyatlarını duyurdu. Kaynak: HABER MERKEZI 908. LG 65 İnç AI QNED Mini LED 4K Smart TV (65QNED7EB3C): 46.900 TL Soundbar 4.250 TL"
+    },
+    {
+      "tur": "haber",
+      "baslik": "Emekli Maaşlarından Vergi Mi Alınacak? IMF'den Yeni Öneri - Hatay Son Dakika Haberleri",
+      "url": "https://www.asigazetesi.com/emekli-maaslarindan-vergi-mi-alinacak-imfden-yeni-oneri",
+      "ozet": "Uluslararası Para Fonu (IMF), Türkiye'ye ilişkin yayımladığı sonuç bildirisinde yüksek emekli gelirlerinin vergilendirilmesini önerdi. Bildiride erken emeklilik"
+    },
+    {
+      "tur": "haber",
+      "baslik": "Çalışanların Vergi Yükü Değişiyor: İlk Dilim 240 Bin TL Oluyor!",
+      "url": "https://www.ertv.com.tr/amp/calisanlarin-vergi-yuku-degisiyor-ilk-dilim-240-bin-tl-oluyor/45908",
+      "ozet": "2022 yılından bu yana uygulanan düzenleme kapsamında, çalışanların kazançlarının asgari ücrete kadar olan bölümü gelir vergisinden muaf tutuluyor."
+    },
+    {
+      "tur": "haber",
+      "baslik": "Resmî Gazete'de yayımlandı: Vergi ve SGK borçlarında yeni dönem!",
+      "url": "https://www.ulusal.com.tr/ekonomi/resmi-gazetede-yayimlandi-vergi-ve-sgk-borclarinda-yeni-donem-15105661",
+      "ozet": "Vergi ve SGK borçlarında yeni dönem! Yeni düzenlemeyle amme alacaklarına uygulanan yıllık tecil faizi yüzde 39'dan yüzde 29'a düşürülürken, yıllık tecil faizi"
+    }
+  ]
+}
