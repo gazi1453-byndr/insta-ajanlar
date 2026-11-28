@@ -366,9 +366,9 @@
   "gorseller": [
     "media/generated/20261128-1656-9/sahne1.jpg"
   ],
-  "durum": "kuyrukta",
+  "durum": "yayin_hatasi",
   "planlanan_zaman": "2026-11-28T18:11:19.053350+03:00",
   "alt_seri": "SON DAKİKA",
-  "hata_sayisi": 2,
+  "hata_sayisi": 3,
   "son_hata": "GET me/accounts: API access blocked. (kod 200)"
 }
