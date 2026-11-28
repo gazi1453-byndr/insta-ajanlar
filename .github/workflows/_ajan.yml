@@ -96,6 +96,7 @@ jobs:
           Erişim geri gelince bir sonraki başarılı çalışma durumu temizler; bu issue'yu kapatabilirsin."
           fi
 
+      - name: TikTok / YouTube paylaşım paketlerini bildir
         if: ${{ !inputs.dry_run && inputs.komut == 'yayinla' }}
         env:
           GH_TOKEN: ${{ github.token }}
