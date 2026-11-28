@@ -108,7 +108,27 @@ def kontrol() -> None:
         raise SystemExit(1)
 
 
+IG_DURUM = DATA / "durum" / "instagram.json"
+
+
 def main() -> None:
+    """Meta Instagram erişimini kapattıysa her çalışma ayrı ayrı çöküp e-posta atmasın:
+    durum dosyası yazılır, iş başarılı biter, iş akışı tek bir GitHub issue açar."""
+    from agents.common import now, write_json
+    from agents.instagram import InstagramBlocked
+    try:
+        _main()
+    except InstagramBlocked as e:
+        onceki = read_json(IG_DURUM, {})
+        write_json(IG_DURUM, {"engelli": True, "mesaj": str(e),
+                              "ilk": onceki.get("ilk") or now().isoformat(), "son": now().isoformat()})
+        print(f"UYARI: Instagram erişimi engelli, bu çalışma atlandı: {e}")
+        return
+    if IG_DURUM.exists() and sys.argv[1:2] and sys.argv[1] in ("topluluk", "kontrol", "analiz"):
+        IG_DURUM.unlink()  # Instagram'a bağlanan komut sorunsuz bitti: engel kalkmış
+
+
+def _main() -> None:
     cmd = sys.argv[1] if len(sys.argv) > 1 else "durum"
     if cmd == "arastir":
         from agents import producer, researcher

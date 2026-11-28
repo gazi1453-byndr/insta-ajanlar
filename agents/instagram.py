@@ -21,6 +21,11 @@ class InstagramError(RuntimeError):
     pass
 
 
+class InstagramBlocked(InstagramError):
+    """Meta erişimi kapattı (uygulama kısıtlandı / token geçersiz). Tekrar denemek işe yaramaz;
+    kullanıcının Meta tarafında düzeltmesi gerekir."""
+
+
 def _ver() -> str:
     return os.environ.get("GRAPH_API_VERSION") or "v25.0"
 
@@ -78,6 +83,9 @@ def _req(method: str, path: str, **params: Any) -> dict:
     data = r.json() if r.content else {}
     if r.status_code >= 400 or "error" in data:
         err = data.get("error", {})
+        msg = str(err.get("message", ""))
+        if err.get("code") == 190 or (err.get("code") == 200 and "blocked" in msg.lower()):
+            raise InstagramBlocked(f"{method} {path}: {msg} (kod {err.get('code')})")
         raise InstagramError(f"{method} {path}: {err.get('message', r.text)} (kod {err.get('code')})")
     return data
 

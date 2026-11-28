@@ -80,7 +80,22 @@ jobs:
           DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
         run: python pipeline.py ${{ inputs.komut }}
 
-      - name: TikTok / YouTube paylaşım paketlerini bildir
+      - name: Instagram engeli varsa tek issue aç
+        if: ${{ !inputs.dry_run }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f data/durum/instagram.json ] || exit 0
+          T="Instagram API erişimi engellendi"
+          if [ -z "$(gh issue list --state open --search "$T in:title" --json number -q '.[0].number')" ]; then
+            MSG=$(python -c "import json;print(json.load(open('data/durum/instagram.json',encoding='utf-8'))['mesaj'])")
+            gh issue create --title "$T" --body "Meta, uygulamanın Instagram erişimini kapattı: \`$MSG\`
+
+          Bu sürede yayın, yorum ve istatistik işleri hata vermeden atlanır (kuyruk korunur).
+          Düzeltmek için: developers.facebook.com > Uygulamalar > uyarılar; facebook.com güvenlik kontrolü; gerekirse yeni IG_ACCESS_TOKEN.
+          Erişim geri gelince bir sonraki başarılı çalışma durumu temizler; bu issue'yu kapatabilirsin."
+          fi
+
         if: ${{ !inputs.dry_run && inputs.komut == 'yayinla' }}
         env:
           GH_TOKEN: ${{ github.token }}

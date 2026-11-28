@@ -112,6 +112,8 @@ def run() -> int:
                 log(AGENT, f"Site güncellenemedi: {e}")
             done += 1
             log(AGENT, f"Yayınlandı: {post['fikir']['konu']} ({link or media_id})")
+        except ig.InstagramBlocked:
+            raise  # Meta engeli: gönderi kuyrukta kalsın, hata sayılmasın
         except Exception as e:
             post["hata_sayisi"] = post.get("hata_sayisi", 0) + 1
             post["son_hata"] = str(e)
