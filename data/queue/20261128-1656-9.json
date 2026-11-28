@@ -369,6 +369,6 @@
   "durum": "kuyrukta",
   "planlanan_zaman": "2026-11-28T18:11:19.053350+03:00",
   "alt_seri": "SON DAKİKA",
-  "hata_sayisi": 1,
+  "hata_sayisi": 2,
   "son_hata": "GET me/accounts: API access blocked. (kod 200)"
 }
