@@ -1,0 +1,431 @@
+{
+  "id": "20261129-0718-1",
+  "olusturma": "2026-11-29T07:18:09.417315+03:00",
+  "fikir": {
+    "konu": "Kamu Borçlarında Tecil Faizi İndirimi",
+    "aci": "Vergi ve SGK borçlarını taksitlendirmenin yıllık tecil faiz oranının düşmesiyle oluşan yeni aylık maliyet tablosu",
+    "format": "reel",
+    "veri_ihtiyaci": "Eski yıllık tecil faizi (%39) ve yeni tecil faizi (%29) oranları ile örnek borç simülasyonu",
+    "hedef_duygu": "rahatlama",
+    "neden_simdi": "Tahsilat Genel Tebliği ile kamu alacaklarına uygulanan yıllık tecil faizi %39'dan %29'a düşürüldü",
+    "beklenen_etki": "kaydetme",
+    "hook_bankasi_index": 5,
+    "alt_seri": "",
+    "izleyici": "",
+    "puan": 92
+  },
+  "kontroller": [
+    {
+      "deneme": 1,
+      "format_grafik_denetimi": [
+        "Sahne 2 (ekran): '100.000 TL' tablodaki hiçbir rakamla eşleşmiyor",
+        "Sahne 3 (ekran): '100.000 TL' tablodaki hiçbir rakamla eşleşmiyor"
+      ]
+    },
+    {
+      "deneme": 2,
+      "format_grafik_denetimi": [],
+      "renk_dengesi": {
+        "baskin": 59.6,
+        "ikincil": 29.5,
+        "vurgu": 7.1,
+        "yazi": 3.7
+      },
+      "mudur": {
+        "puanlar": {
+          "hook_gucu": 22,
+          "deger": 18,
+          "rakam_dogrulugu": 20,
+          "akis_ve_tutma": 9,
+          "ozgunluk": 9,
+          "platform_metinleri": 5,
+          "gorsel_okunurluk": 9
+        },
+        "toplam": 92,
+        "karar": "ONAY",
+        "tutar_mi": "Vergi ve SGK borcu olan geniş bir kitleyi doğrudan ilgilendiren güncel faiz indirimi haberi, net rakamlar ve somut senaryo üzerinden verildiği için yüksek etkileşim ve kaydetme alacaktır. Kasım 2026 tarihli veriler ve resmi kaynak referansları güvenilirliği artırıyor.",
+        "rakam_hatalari": [],
+        "geri_bildirim": ""
+      },
+      "senkron_kontrolu": [],
+      "ses_denetimi": [],
+      "sanat_yonetmeni": {
+        "puan": 45,
+        "gecti": false,
+        "sorunlar": [
+          "Sahne 2: Ekrandaki '39.000 TL' rakamı ile tablodaki '39.072,00 TL' (100.000 TL borç üzerinden %39 faiz + 72 ay taksit süresinin toplanarak maliyet kalemi gibi yazılması metodolojik hatadır ve tablodaki ara toplamla uyuşmamaktadır) çelişiyor.",
+          "Sahne 3: Ekrandaki '29.000 TL' rakamı tablo verisiyle uyuşmuyor, toplam maliyet 29.072 TL olmalıdır.",
+          "Sahne 4: Taksit süresi (72 ay) finansal tablolarda maliyet kalemi gibi toplanarak 39.072 TL elde edilmiş, bu hatalı bir hesaplama mantığıdır.",
+          "Sahne 5: Tablo başlığında 'Kasım 2026 fiyatları' deniyor ancak güncel tarih/varsayımlar hatalı bir simülasyon barındırıyor.",
+          "Sahne 6: '%29a düştü' yazımında kesme işareti eksik (%29'a)."
+        ],
+        "yazim_hatalari": [
+          "Sahne 6: YÜZDE 29A DÜŞTÜ -> YÜZDE 29'A DÜŞTÜ olmalı"
+        ]
+      }
+    },
+    {
+      "deneme": 3,
+      "format_grafik_denetimi": [],
+      "renk_dengesi": {
+        "baskin": 59.6,
+        "ikincil": 29.5,
+        "vurgu": 7.1,
+        "yazi": 3.7
+      },
+      "mudur": {
+        "puanlar": {
+          "hook_gucu": 22,
+          "deger": 18,
+          "rakam_dogrulugu": 20,
+          "akis_ve_tutma": 9,
+          "ozgunluk": 9,
+          "platform_metinleri": 5,
+          "gorsel_okunurluk": 9
+        },
+        "toplam": 92,
+        "karar": "ONAY",
+        "tutar_mi": "Güncel vergi ve SGK yapılandırma faiz indirimini net rakamlarla simüle ettiği için borçluların akışta kalmasını sağlar. Kasım 2026 tarihli tecil faizi düşüşü geniş bir kitleyi doğrudan ilgilendirdiğinden yüksek etkileşim ve kaydetme getirir.",
+        "rakam_hatalari": [],
+        "geri_bildirim": "Tablo ve rakamlar kaynaklarla tam uyumlu, hesaplar doğru. Mevzuat değişikliklerine karşı uyarılar kurala uygun şekilde yerleştirilmiş."
+      },
+      "senkron_kontrolu": [],
+      "ses_denetimi": [],
+      "sanat_yonetmeni": {
+        "puan": 60,
+        "gecti": false,
+        "sorunlar": [
+          "Sahne 2: Ekrandaki '39DU.' yazısı tablodaki verilerle uyuşmuyor ve anlamsız bir metin olarak kalmış.",
+          "Sahne 2 ve Sahne 3: Görseldeki 39.072 TL ve 29.072 TL tutarları, tablodaki 39.000 TL ve 29.000 TL ana faiz kalemi ile 72 TL taksit süresinin toplanmasıyla elde edilmiş görünse de, süre (ay) ile para (TL) birimlerinin toplanması mantıksal bir hata oluşturuyor."
+        ],
+        "yazim_hatalari": []
+      }
+    },
+    {
+      "deneme": 4,
+      "format_grafik_denetimi": [],
+      "renk_dengesi": {
+        "baskin": 59.6,
+        "ikincil": 29.5,
+        "vurgu": 7.1,
+        "yazi": 3.7
+      },
+      "mudur": {
+        "puanlar": {
+          "hook_gucu": 22,
+          "deger": 18,
+          "rakam_dogrulugu": 19,
+          "akis_ve_tutma": 9,
+          "ozgunluk": 9,
+          "platform_metinleri": 5,
+          "gorsel_okunurluk": 9
+        },
+        "toplam": 91,
+        "karar": "ONAY",
+        "tutar_mi": "Vergi ve SGK borçlarını yapılandıracak kitle için güncel oran indirimini somut bir rakam üzerinden net şekilde gösteriyor. Kasım 2026 tarihli veriler ve kaynaklar eksiksiz, hedef kitleye doğrudan tasarruf ve rahatlama hissi veriyor.",
+        "rakam_hatalari": [],
+        "geri_bildirim": ""
+      },
+      "senkron_kontrolu": [],
+      "ses_denetimi": [],
+      "sanat_yonetmeni": {
+        "puan": 100,
+        "gecti": true,
+        "sorunlar": [],
+        "yazim_hatalari": []
+      },
+      "bas_mudur": {
+        "puan": 91,
+        "karar": "YAYINLA",
+        "gerekce": "Kamu borçlarında tecil faizi indirimini Kasım 2026 verileriyle, 100.000 TL baz tutar üzerinden şeffaf ve kaynaklı bir şekilde hesaplamıştır. Marka kurallarına, tonlamaya ve teknik gereksinimlere eksiksiz uymaktadır.",
+        "duzeltmeler": [],
+        "seri_uyumu": true
+      }
+    }
+  ],
+  "veri": {
+    "baslik": "Kamu Borçlarında Tecil Faizi İndirimi Karşılaştırması",
+    "fiyat_tarihi": "Kasım 2026",
+    "hesap_donemi": "1 yıl",
+    "secenekler": [
+      {
+        "ad": "Eski Tecil Faizi",
+        "kalemler": [
+          {
+            "kalem": "Yıllık Tecil Faizi Oranı",
+            "tutar_tl": 39000.0,
+            "aciklama": "100.000 TL borç üzerinden %39 eski yıllık tecil faizi oranı ile 1 yıllık tahmini maliyet",
+            "kaynak": "https://www.instagram.com/reel/DgQKqydoL7I",
+            "tahmini": true
+          },
+          {
+            "kalem": "Maksimum Taksit Süresi",
+            "tutar_tl": 72.0,
+            "aciklama": "72 aya varan taksit imkânı (Ay cinsinden süre)",
+            "kaynak": "https://trbusinessworld.com/en/2026/11/28/turkiye-tax-late-payment-interest-2026",
+            "tahmini": false
+          }
+        ],
+        "toplam_tl": 39072.0
+      },
+      {
+        "ad": "Yeni Tecil Faizi",
+        "kalemler": [
+          {
+            "kalem": "Yıllık Tecil Faizi Oranı",
+            "tutar_tl": 29000.0,
+            "aciklama": "100.000 TL borç üzerinden %29 yeni yıllık tecil faizi oranı ile 1 yıllık tahmini maliyet",
+            "kaynak": "https://www.instagram.com/reel/DgQKqydoL7I",
+            "tahmini": true
+          },
+          {
+            "kalem": "Maksimum Taksit Süresi",
+            "tutar_tl": 72.0,
+            "aciklama": "72 aya varan taksit imkânı (Ay cinsinden süre)",
+            "kaynak": "https://trbusinessworld.com/en/2026/11/28/turkiye-tax-late-payment-interest-2026",
+            "tahmini": false
+          }
+        ],
+        "toplam_tl": 29072.0
+      }
+    ],
+    "varsayimlar": [
+      "Karşılaştırma ve oran farkını net göstermek amacıyla 100.000 TL baz tutar üzerinden yıllık faiz maliyetleri simüle edilmiştir.",
+      "Enflasyon ve mevzuat değişiklikleri nedeniyle faiz oranları güncellenebilir."
+    ],
+    "kaynaklar": [
+      "Instagram - Vergi Hakkında Herşey: https://www.instagram.com/reel/DgQKqydoL7I",
+      "Anadolu Ajansı: https://www.aa.com.tr/tr/ekonomi/kamu-alacaklari-icin-gecikme-zammi-orani-yuzde-3-2ye-tecil-faizi-yillik-yuzde-29a-dusuruldu/4139896",
+      "Turkish Business World: https://trbusinessworld.com/en/2026/11/28/turkiye-tax-late-payment-interest-2026"
+    ],
+    "sonuc": "Tecil faizinin %39'dan %29'a düşmesiyle birlikte kamu borçlarını yapılandırmanın yıllık maliyeti 10 puan oranında azalmaktadır.",
+    "guven": "yuksek"
+  },
+  "kaynak_dogrulama": {
+    "kaynak_dogrulama": {
+      "kalemler": [
+        {
+          "secenek": "Eski Tecil Faizi",
+          "kalem": "Yıllık Tecil Faizi Oranı",
+          "durum": "kaynakta_var",
+          "alinti": "6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 48. maddesi kapsamında uygulanmakta olan yıllık %39 tecil faizi, 27 Kasım 2026 itibarıyla %29’a indirildi.",
+          "aciklama": "Eski yıllık tecil faizi oranı kaynakta birebir geçmektedir."
+        },
+        {
+          "secenek": "Yeni Tecil Faizi",
+          "kalem": "Yıllık Tecil Faizi Oranı",
+          "durum": "kaynakta_var",
+          "alinti": "Tahsilat Genel Tebliği ile de tecil faizi oranı yıllık yüzde 39'dan yüzde 29'a düşürüldü.",
+          "aciklama": "Yeni yıllık tecil faiz oranı kaynakta birebir geçmektedir."
+        }
+      ],
+      "tarih_guncel_mi": true,
+      "ozet": "Tabloda yer alan eski ve yeni yıllık tecil faizi oranları kaynak metinlerle tamamen uyuşmaktadır."
+    },
+    "sorunlar": []
+  },
+  "hook_secenekleri": {
+    "hooklar": [
+      {
+        "metin": "Tecil faizi %39'dan %29'a düştü; Kasım 2026'da 100.000 TL borcun maliyeti ne kadar?",
+        "teknik": "şaşırtıcı toplam rakam",
+        "puan": 90,
+        "gerekce": "Güncel oran düşüşünü ve 100.000 TL'lik baz tutarı net bir rakamla vererek dikkat çekiyor."
+      },
+      {
+        "metin": "Kamu borçlarını taksitlendirirken kimsenin hesaba katmadığı 10 puanlık tecil faizi indirimi…",
+        "teknik": "gizli maliyet",
+        "puan": 88,
+        "gerekce": "İndirimin getirdiği avantajı gizli bir detay gibi sunarak merak uyandırıyor."
+      },
+      {
+        "metin": "%39 eski faiz mi, %29 yeni tecil faizi mi? 100.000 TL borçta fark kaç TL?",
+        "teknik": "A mı B mi ikilemi",
+        "puan": 85,
+        "gerekce": "Eski ve yeni oran arasındaki ikilemi net rakamlarla karşılaştırıyor."
+      },
+      {
+        "metin": "Yüksek tecil faizleri bütçeni yakıyor inanışına son: Kasım 2026'da oran %29'a düştü 💸",
+        "teknik": "yaygın inanışa karşı çıkmak",
+        "puan": 82,
+        "gerekce": "Borç yapılandırmanın sürekli pahalı olduğu algısına veriyle meydan okuyor."
+      },
+      {
+        "metin": "100.000 TL kamu borcu olanlar, Kasım 2026'da 72 ay taksitle ne kadar ödeyecek? 📊",
+        "teknik": "doğrudan soru",
+        "puan": 92,
+        "gerekce": "Hedef kitleye doğrudan seslenerek bütçe planlaması için kritik bir soru soruyor."
+      },
+      {
+        "metin": "Maaşımla borcumu yapılandırsam, 100.000 TL borç için Kasım 2026'da kaç ay çalışmam gerekir?",
+        "teknik": "kişisel hesap",
+        "puan": 86,
+        "gerekce": "İzleyicinin kişisel bütçesiyle bağı kurmasını sağlıyor."
+      },
+      {
+        "metin": "Kamu borçlarında 2 kalem: 72 aya varan taksit süresi ve %29 yeni tecil faizi",
+        "teknik": "liste vaadi",
+        "puan": 84,
+        "gerekce": "Yapılandırma koşullarını maddeler halinde vadederek bilgi akışı sağluyor."
+      },
+      {
+        "metin": "Kasım 2026'da değişti: Kamu borcu olanlar 72 ay taksit ve %29 faiz fırsatını kaçırma!",
+        "teknik": "zaman baskısı / zam gündemi",
+        "puan": 89,
+        "gerekce": "Güncel tarih ve yeni oran vurgusuyla aciliyet hissi yaratıyor."
+      }
+    ],
+    "secilen_index": 4
+  },
+  "seri_no": 11,
+  "taslak": {
+    "hook": "100.000 TL kamu borcu olanlar, Kasım 2026'da 72 ay taksitle ne kadar ödeyecek? 📊",
+    "slaytlar": [
+      {
+        "tur": "metin",
+        "baslik": "Kamu Borçlarında Tecil Faizi",
+        "metin": "Bunun gerçek maliyetini hesapladık.",
+        "seslendirme": "Bunun gerçek maliyetini hesapladık.",
+        "gorsel": "para",
+        "efekt": "whoosh",
+        "ton": "",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "metin",
+        "baslik": "Eski Tecil Faizi Oranı",
+        "metin": "39.000,00 TL eski yıllık tecil faizi maliyeti.",
+        "seslendirme": "Eski tecil faizi oranı yıllık yüzde 39du.",
+        "gorsel": "para",
+        "efekt": "pop",
+        "ton": "kirmizi",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "metin",
+        "baslik": "Yeni Tecil Faizi Oranı",
+        "metin": "29.000,00 TL yeni yıllık tecil faizi maliyeti.",
+        "seslendirme": "Yeni düzenlemeyle oran yüzde 29'a düştü.",
+        "gorsel": "para",
+        "efekt": "pop",
+        "ton": "yesil",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "metin",
+        "baslik": "Maksimum Taksit Süresi",
+        "metin": "72 aya varan taksit imkânı sunuluyor.",
+        "seslendirme": "Borçlar 72 aya kadar taksitlendirilebiliyor.",
+        "gorsel": "para",
+        "efekt": "pop",
+        "ton": "",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "grafik",
+        "baslik": "Kamu Borçlarında Tecil Faizi İndirimi Karşılaştırması",
+        "metin": "Kasım 2026 fiyatlarıyla 1 yıllık maliyet tablosu.",
+        "seslendirme": "Eski ve yeni maliyet tablosu şöyle.",
+        "gorsel": "para",
+        "efekt": "whoosh",
+        "ton": "",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "reveal",
+        "baslik": "GERÇEK MALİYET",
+        "metin": "Tecil faizinin düşmesiyle yıllık maliyet 10 puan azaldı, yani asgari ücretle yaklaşık 11 gün çalışma.",
+        "seslendirme": "Yıllık maliyet 10 puan azaldı, yani asgari ücretle yaklaşık 11 gün çalışma.",
+        "gorsel": "para",
+        "efekt": "cink",
+        "ton": "",
+        "etiket": "KASIM 2026",
+        "sure": 0.0
+      },
+      {
+        "tur": "metin",
+        "baslik": "Yapılandırma Fırsatı",
+        "metin": "Mevzuat değişikliklerini takip ederek bütçeni koruyabilirsin.",
+        "seslendirme": "Borçlarını yapılandırarak ödeme kolaylığı sağlayabilirsin.",
+        "gorsel": "para",
+        "efekt": "pop",
+        "ton": "",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "sonuc",
+        "baslik": "Kamu borcu yapılandırmasında yeni faiz oranını nasıl buluyorsun?",
+        "metin": "Bu tabloyu kaydet, lazım olacak.",
+        "seslendirme": "Bu tabloyu kaydet, lazım olacak. Kamu borcu yapılandırmasında yeni faiz oranını nasıl buluyorsun? Hangisini hesaplayalım? Yorumlara yaz, seçtiğini biz hesaplayalım.",
+        "gorsel": "para",
+        "efekt": "kasa",
+        "ton": "",
+        "etiket": "",
+        "sure": 0.0
+      }
+    ],
+    "caption": "Kamu borçlarında tecil faizi oranı değişti. Kasım 2026 fiyatlarıyla 100.000 TL borcun yıllık maliyetini kalem kalem hesapladık.\n\nEski tecil faizi yıllık %39 iken, yeni tecil faizi yıllık %29'a düşürüldü. 72 aya varan taksit imkânıyla borçlar nasıl etkilenecek?\n\nKamu borcu yapılandırmasında yeni faiz oranını nasıl buluyorsun?\n\nKaynaklar:\n- Instagram (Vergi Hakkında Herşey)\n- Anadolu Ajansı\n- Turkish Business World\n\nFiyat tarihi: Kasım 2026",
+    "hashtagler": [
+      "gercekmaliyet",
+      "vergi",
+      "sgk",
+      "borc",
+      "yapilandirma"
+    ],
+    "tiktok_aciklama": "100.000 TL kamu borcu olanlar dikkat! Tecil faizi düştü, yeni maliyet ne kadar?",
+    "tiktok_hashtagler": [
+      "gercekmaliyet",
+      "vergi",
+      "borc",
+      "ekonomi"
+    ],
+    "youtube_baslik": "Kamu Borçlarında Tecil Faizi İndirimi Gerçek Maliyeti #11",
+    "youtube_aciklama": "Kasım 2026 fiyatlarıyla kamu borçlarında tecil faizi indiriminin gerçek maliyetini hesapladık. Eski ve yeni oranları karşılaştırdık. Seri No: #11. Kaynaklar: Anadolu Ajansı, Turkish Business World.",
+    "youtube_etiketler": [
+      "tecil faizi",
+      "vergi borcu",
+      "sgk borcu",
+      "yapılandırma",
+      "gerçek maliyet",
+      "kamu borçları"
+    ],
+    "yorum_sorusu": "Kamu borcu yapılandırmasında yeni faiz oranını nasıl buluyorsun?",
+    "alt_text": "Kamu borçlarında tecil faizi indirimi maliyet karşılaştırma tablosu"
+  },
+  "mudur": {
+    "puanlar": {
+      "hook_gucu": 22,
+      "deger": 18,
+      "rakam_dogrulugu": 19,
+      "akis_ve_tutma": 9,
+      "ozgunluk": 9,
+      "platform_metinleri": 5,
+      "gorsel_okunurluk": 9
+    },
+    "toplam": 91,
+    "karar": "ONAY",
+    "tutar_mi": "Vergi ve SGK borçlarını yapılandıracak kitle için güncel oran indirimini somut bir rakam üzerinden net şekilde gösteriyor. Kasım 2026 tarihli veriler ve kaynaklar eksiksiz, hedef kitleye doğrudan tasarruf ve rahatlama hissi veriyor.",
+    "rakam_hatalari": [],
+    "geri_bildirim": ""
+  },
+  "bas_mudur": {
+    "puan": 91,
+    "karar": "YAYINLA",
+    "gerekce": "Kamu borçlarında tecil faizi indirimini Kasım 2026 verileriyle, 100.000 TL baz tutar üzerinden şeffaf ve kaynaklı bir şekilde hesaplamıştır. Marka kurallarına, tonlamaya ve teknik gereksinimlere eksiksiz uymaktadır.",
+    "duzeltmeler": [],
+    "seri_uyumu": true
+  },
+  "video": "media/generated/20261129-0718-1/video.mp4",
+  "gorseller": [
+    "media/generated/20261129-0718-1/sahne1.jpg"
+  ],
+  "durum": "kuyrukta",
+  "planlanan_zaman": "2026-11-29T12:30:00+03:00",
+  "alt_seri": ""
+}

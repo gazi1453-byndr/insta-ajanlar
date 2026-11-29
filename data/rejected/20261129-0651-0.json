@@ -1,0 +1,431 @@
+{
+  "id": "20261129-0651-0",
+  "olusturma": "2026-11-29T06:51:11.421440+03:00",
+  "fikir": {
+    "konu": "2027 IMEI Kayıt Ücreti ve Yeniden Değerleme Oranı",
+    "aci": "Resmi Gazete'de yayımlanan %27,83'lük yeniden değerleme oranıyla IMEI kayıt ücretinin 69.358 TL'ye çıkışının bireysel bütçeye yükü",
+    "format": "reel",
+    "veri_ihtiyaci": "Mevcut IMEI kayıt ücreti (54.258 TL) ve 2027 başından itibaren geçerli olacak yeni tutar (69.358 TL)",
+    "hedef_duygu": "şaşkınlık",
+    "neden_simdi": "Resmi Gazete'de yayımlanan Vergi Usul Kanunu Tebliği ile 2027 yeniden değerleme oranı %27,83 oldu; IMEI ücreti 69.358 TL'ye çıkıyor",
+    "beklenen_etki": "paylaşma",
+    "hook_bankasi_index": 1,
+    "alt_seri": "HAFTANIN GERÇEK MALİYETİ",
+    "izleyici": "",
+    "puan": 98
+  },
+  "kontroller": [
+    {
+      "deneme": 1,
+      "format_grafik_denetimi": [],
+      "renk_dengesi": {
+        "baskin": 60.3,
+        "ikincil": 29.6,
+        "vurgu": 7.0,
+        "yazi": 3.1
+      },
+      "mudur": {
+        "puanlar": {
+          "hook_gucu": 24,
+          "deger": 20,
+          "rakam_dogrulugu": 20,
+          "akis_ve_tutma": 10,
+          "ozgunluk": 9,
+          "platform_metinleri": 5,
+          "gorsel_okunurluk": 10
+        },
+        "toplam": 98,
+        "karar": "ONAY",
+        "tutar_mi": "Güncel Resmi Gazete yeniden değerleme oranına dayanan, binlerce kişiyi yakından ilgilendiren yüksek maliyetli bir konuyu kalem kalem rakamlarla incelemesi nedeniyle çok yüksek etkileşim ve kaydetme alacaktır. Tablo verileri ve hesaplamalar tamamen hatasız.",
+        "rakam_hatalari": [],
+        "geri_bildirim": ""
+      },
+      "senkron_kontrolu": [
+        "Süre hedef dışında: 46.2 sn (hedef 35-42 sn)",
+        "Sahne 2 çok uzun (4.6 sn > 4.3 sn): seslendirmesini kısalt (rakamları yuvarla, dolguyu at)",
+        "Sahne 5 çok uzun (4.8 sn > 4.3 sn): seslendirmesini kısalt (rakamları yuvarla, dolguyu at)"
+      ]
+    },
+    {
+      "deneme": 2,
+      "format_grafik_denetimi": [],
+      "renk_dengesi": {
+        "baskin": 60.3,
+        "ikincil": 29.7,
+        "vurgu": 7.0,
+        "yazi": 3.0
+      },
+      "mudur": {
+        "puanlar": {
+          "hook_gucu": 24,
+          "deger": 19,
+          "rakam_dogrulugu": 20,
+          "akis_ve_tutma": 10,
+          "ozgunluk": 9,
+          "platform_metinleri": 5,
+          "gorsel_okunurluk": 10
+        },
+        "toplam": 97,
+        "karar": "ONAY",
+        "tutar_mi": "Güncel ve çok yüksek merak uyandıran bir vergi/harç artışını net kalemlerle ve kaynakla erken aşamada sunduğu için yüksek etkileşim alır ve kaydedilir.",
+        "rakam_hatalari": [],
+        "geri_bildirim": "Tablo, hesaplamalar ve kaynaklar kurallara tamamen uygun. Onaylanmıştır."
+      },
+      "senkron_kontrolu": [],
+      "ses_denetimi": [],
+      "sanat_yonetmeni": {
+        "puan": 85,
+        "gecti": false,
+        "sorunlar": [
+          "Sahne 6: Tablodaki 'FARK' kalemi görselde 15.440 TL olarak gösterilmiş ancak 2027 toplamı (70.948 TL) ile 2026 toplamı (55.508 TL) arasındaki fark 15.440 TL doğru hesaplanmış görünse de, detaydaki kalemlerin bazıları (örneğin çıkış harcı dahil edilip edilmeme durumu) tablonun bütünüyle tam senkronize edilmesi gereken yerlerde netleştirilmelidir."
+        ],
+        "yazim_hatalari": []
+      }
+    },
+    {
+      "deneme": 3,
+      "format_grafik_denetimi": [],
+      "renk_dengesi": {
+        "baskin": 60.7,
+        "ikincil": 29.5,
+        "vurgu": 6.8,
+        "yazi": 2.9
+      },
+      "mudur": {
+        "puanlar": {
+          "hook_gucu": 24,
+          "deger": 20,
+          "rakam_dogrulugu": 20,
+          "akis_ve_tutma": 10,
+          "ozgunluk": 9,
+          "platform_metinleri": 5,
+          "gorsel_okunurluk": 10
+        },
+        "toplam": 98,
+        "karar": "ONAY",
+        "tutar_mi": "Güncel Resmi Gazete yeniden değerleme oranıyla milyonlarca insanı doğrudan ilgilendiren devasa bir maliyet artışını net rakamlarla ele alıyor. Hem merak uyandırıyor hem de kalem kalem bütçe hesabı sunarak yüksek etkileşim ve kayıt oranı yakalıyor.",
+        "rakam_hatalari": [],
+        "geri_bildirim": ""
+      },
+      "senkron_kontrolu": [
+        "Süre hedef dışında: 45.6 sn (hedef 35-42 sn)",
+        "Sahne 2 çok uzun (4.7 sn > 4.3 sn): seslendirmesini kısalt (rakamları yuvarla, dolguyu at)"
+      ]
+    },
+    {
+      "deneme": 4,
+      "format_grafik_denetimi": [],
+      "renk_dengesi": {
+        "baskin": 60.7,
+        "ikincil": 29.5,
+        "vurgu": 6.8,
+        "yazi": 2.9
+      },
+      "mudur": {
+        "puanlar": {
+          "hook_gucu": 24,
+          "deger": 19,
+          "rakam_dogrulugu": 20,
+          "akis_ve_tutma": 10,
+          "ozgunluk": 9,
+          "platform_metinleri": 5,
+          "gorsel_okunurluk": 10
+        },
+        "toplam": 97,
+        "karar": "ONAY",
+        "tutar_mi": "Güncel ve yüksek merak uyandıran bir vergi/harç artışını kalem kalem ve kaynaklı şekilde tam zamanında sunduğu için yüksek etkileşim alacak.",
+        "rakam_hatalari": [],
+        "geri_bildirim": ""
+      },
+      "senkron_kontrolu": [],
+      "ses_denetimi": [],
+      "sanat_yonetmeni": {
+        "puan": 70,
+        "gecti": false,
+        "sorunlar": [
+          "Sahne 2: Ekrandaki 55.508,00 TL tutarı, sahne 7 ve tablo verilerindeki '55508 TL' (noktasız veya farklı format) ile tipografi uyumsuzluğu yaratıyor.",
+          "Sahne 7: Tablo içerisinde 'Fark' kalemi 15.440 TL olarak gösterilmiş ancak 70.948 - 55.508 = 15.440 TL doğru olmasına rağmen harç zam farkı detayı tabloda net ayrışmıyor."
+        ],
+        "yazim_hatalari": []
+      }
+    }
+  ],
+  "veri": {
+    "baslik": "2027 Yurt Dışı Telefon IMEI Kayıt Maliyeti",
+    "fiyat_tarihi": "Kasım 2026",
+    "hesap_donemi": "Tek seferlik",
+    "secenekler": [
+      {
+        "ad": "2026 IMEI Kaydı",
+        "kalemler": [
+          {
+            "kalem": "IMEI Kayıt Ücreti (2026)",
+            "tutar_tl": 54258.0,
+            "aciklama": "2026 yılı boyunca uygulanan yasal maktu harç bedeli",
+            "kaynak": "LOG - https://www.log.com.tr/yeniden-degerleme-orani-resmilesti-imei-kayit-ucreti-tam-69-358-tlye-cikiyor",
+            "tahmini": false
+          },
+          {
+            "kalem": "Yurt Dışına Çıkış Harcı",
+            "tutar_tl": 1250.0,
+            "aciklama": "Mevcut yurt dışına çıkış harcı bedeli",
+            "kaynak": "LOG - https://www.log.com.tr/yeniden-degerleme-orani-resmilesti-imei-kayit-ucreti-tam-69-358-tlye-cikiyor",
+            "tahmini": false
+          }
+        ],
+        "toplam_tl": 55508.0
+      },
+      {
+        "ad": "2027 IMEI Kaydı",
+        "kalemler": [
+          {
+            "kalem": "IMEI Kayıt Ücreti (2027)",
+            "tutar_tl": 69358.0,
+            "aciklama": "%27,83 yeniden değerleme oranının 2026 bedeline uygulanmasıyla bulunan yeni tutar",
+            "kaynak": "LOG - https://www.log.com.tr/yeniden-degerleme-orani-resmilesti-imei-kayit-ucreti-tam-69-358-tlye-cikiyor",
+            "tahmini": false
+          },
+          {
+            "kalem": "Yurt Dışına Çıkış Harcı (2027 Tahmini)",
+            "tutar_tl": 1590.0,
+            "aciklama": "Mevcut harç bedeline %27,83 yeniden değerleme oranının uygulanmasıyla öngörülen tutar",
+            "kaynak": "LOG - https://www.log.com.tr/yeniden-degerleme-orani-resmilesti-imei-kayit-ucreti-tam-69-358-tlye-cikiyor",
+            "tahmini": true
+          }
+        ],
+        "toplam_tl": 70948.0
+      }
+    ],
+    "varsayimlar": [
+      "2027 yılı yurt dışına çıkış harcı, mevcut 1.250 TL'lik tutara %27,83 yeniden değerleme oranının yansıtılmasıyla hesaplanmıştır.",
+      "Enflasyon ve vergi düzenlemeleri nedeniyle tutarlar değişiklik gösterebilir."
+    ],
+    "kaynaklar": [
+      "LOG - https://www.log.com.tr/yeniden-degerleme-orani-resmilesti-imei-kayit-ucreti-tam-69-358-tlye-cikiyor",
+      "İSMMMO Mevzuat Sirküleri - https://ismmmo.org.tr/MevzuatSirkulerleri/25112026_mevzuat_sirkuleri_87-1.pdf",
+      "Webrazzi - https://webrazzi.com/2026/11/03/2027-yili-imei-kayit-ucreti-69-bin-358-tl-oldu"
+    ],
+    "sonuc": "2027 yılında IMEI kayıt ücreti %27,83 artışla 69.358 TL'ye yükselmektedir.",
+    "guven": "yuksek"
+  },
+  "kaynak_dogrulama": {
+    "kaynak_dogrulama": {
+      "kalemler": [
+        {
+          "secenek": "2026 IMEI Maliyeti",
+          "kalem": "IMEI Kayıt Ücreti",
+          "durum": "kaynakta_var",
+          "alinti": "2026 yılı boyunca uygulanan yasal maktu harç bedeli",
+          "aciklama": "2026 yılı için tabloda belirtilen 54,258.00 TL tutarı kaynaklarda 54.258 TL olarak geçmektedir."
+        },
+        {
+          "secenek": "2027 IMEI Maliyeti",
+          "kalem": "IMEI Kayıt Ücreti",
+          "durum": "hesaplanan",
+          "alinti": "54258 * 1.2783 = 69358.42 (Kaynak: %27,83 yeniden değerleme oranının 2026 yılı tutarına uygulanması, 599 Seri No’lu Vergi Usul Kanunu Genel Tebliği)",
+          "aciklama": "54.258 TL tutarının %27,83 oranında artırılmasıyla elde edilen sonuç tablodaki 69,358.00 TL ile uyuşmaktadır."
+        }
+      ],
+      "tarih_guncel_mi": true,
+      "ozet": "2026 ve 2027 IMEI kayıt ücretleri kaynak metinlerde ve Resmî Gazete'de yayımlanan VUK Genel Tebliği verileriyle birebir doğrulanmıştır."
+    },
+    "sorunlar": []
+  },
+  "hook_secenekleri": {
+    "hooklar": [
+      {
+        "metin": "2027 IMEI kayıt maliyeti cebinden tam 70.948 TL alıyor 💸",
+        "teknik": "şaşırtıcı toplam rakam",
+        "puan": 95,
+        "gerekce": "Toplam 2027 IMEI maliyetini 70.948 TL olarak doğrudan vererek şaşırtıcı toplam rakam tekniğini uyguluyor."
+      },
+      {
+        "metin": "69.358 TL IMEI yetmiyor; kimsenin hesaba katmadığı çıkış harcı maliyeti...",
+        "teknik": "gizli maliyet",
+        "puan": 90,
+        "gerekce": "Yurt dışına çıkış harcının eklenmesini gizli maliyet olarak öne çıkarıyor."
+      },
+      {
+        "metin": "2026'da 55.508 TL olan IMEI kaydı 2027'de 70.948 TL: Fark ne kadar?",
+        "teknik": "A mı B mi ikilemi",
+        "puan": 88,
+        "gerekce": "2026 ve 2027 maliyetlerini karşılaştırarak ikilem yaratıyor."
+      },
+      {
+        "metin": "%27,83 yeniden değerleme oranı bütçeni 2027'de nasıl etkileyecek?",
+        "teknik": "yaygın inanışa karşı çıkmak",
+        "puan": 85,
+        "gerekce": "Yeniden değerleme oranının bütçeye etkisini sorguluyor."
+      },
+      {
+        "metin": "Kasım 2026 fiyatlarıyla 2027 IMEI maliyetini ödemeye hazır mısın?",
+        "teknik": "doğrudan soru",
+        "puan": 82,
+        "gerekce": "İzleyiciye doğrudan 2027 maliyetini soruyor."
+      },
+      {
+        "metin": "69.358 TL'lik IMEI ücreti için kaç ay çalışman gerekiyor?",
+        "teknik": "kişisel hesap",
+        "puan": 92,
+        "gerekce": "Yeni ücretle telefon kaydetmek için kaç ay çalışmak gerekeceğini sorguluyor."
+      },
+      {
+        "metin": "2027 IMEI kaydı için ödeyeceğin 2 kalem masraf 📊",
+        "teknik": "liste vaadi",
+        "puan": 86,
+        "gerekce": "Kayıt ücreti ve harç olmak üzere 2 kalemi listeliyor."
+      },
+      {
+        "metin": "Resmi Gazete'de yayımlandı: 2027 IMEI zamlı tarifesi cebini nasıl yakacak?",
+        "teknik": "zaman baskısı / zam gündemi",
+        "puan": 94,
+        "gerekce": "Yeniden değerleme oranının yürürlüğe girişine dikkat çekiyor."
+      }
+    ],
+    "secilen_index": 0
+  },
+  "seri_no": 11,
+  "taslak": {
+    "hook": "2027 IMEI kayıt maliyeti cebinden tam 70.948,00 TL alıyor",
+    "slaytlar": [
+      {
+        "tur": "metin",
+        "baslik": "2027 IMEI Maliyeti",
+        "metin": "Bunun gerçek maliyetini hesapladık.",
+        "seslendirme": "Bunun gerçek maliyetini hesapladık, haftanın gerçek maliyeti başlıyor.",
+        "gorsel": "telefon",
+        "efekt": "whoosh",
+        "ton": "",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "metin",
+        "baslik": "2026 Mevcut Tutar",
+        "metin": "Kasım 2026 fiyatlarıyla mevcut kayıt.",
+        "seslendirme": "2026 toplam maliyet 55.508,00 TL.",
+        "gorsel": "telefon",
+        "efekt": "pop",
+        "ton": "",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "metin",
+        "baslik": "Yasal Maktu Harç",
+        "metin": "Kasım 2026 fiyatlarıyla mevcut kayıt ücreti.",
+        "seslendirme": "Mevcut IMEI kayıt ücreti 54.258,00 TL.",
+        "gorsel": "telefon",
+        "efekt": "pop",
+        "ton": "",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "metin",
+        "baslik": "Yurt Dışı Çıkış",
+        "metin": "Mevcut yurt dışına çıkış harcı.",
+        "seslendirme": "Yurt dışı çıkış harcı 1.250,00 TL.",
+        "gorsel": "para",
+        "efekt": "pop",
+        "ton": "",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "metin",
+        "baslik": "2027 Zam Oranı",
+        "metin": "Resmi Gazete tebliğiyle açıklanan oran.",
+        "seslendirme": "Yeniden değerleme oranı yüzde 27,83 oldu.",
+        "gorsel": "para",
+        "efekt": "pop",
+        "ton": "kirmizi",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "metin",
+        "baslik": "Yeni Kayıt Ücreti",
+        "metin": "2027 yılı IMEI kayıt ücreti.",
+        "seslendirme": "Yeni kayıt ücreti 69.358,00 TL oldu.",
+        "gorsel": "telefon",
+        "efekt": "darbe",
+        "ton": "kirmizi",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "grafik",
+        "baslik": "2027 Yurt Dışı Telefon IMEI Kayıt Maliyeti",
+        "metin": "Kasım 2026 fiyatlarıyla kalem kalem kıyaslama.",
+        "seslendirme": "Kalem kalem değişim tablosu böyle.",
+        "gorsel": "",
+        "efekt": "",
+        "ton": "",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "reveal",
+        "baslik": "GERÇEK MALİYET",
+        "metin": "Yani asgari ücretle yaklaşık 16 gün çalışma.",
+        "seslendirme": "Yani asgari ücretle yaklaşık 16 gün çalışma.",
+        "gorsel": "telefon",
+        "efekt": "kasa",
+        "ton": "kirmizi",
+        "etiket": "2027 TOPLAM",
+        "sure": 0.0
+      },
+      {
+        "tur": "metin",
+        "baslik": "Bütçe Koruması",
+        "metin": "Yıl sonu geçişlerinde Resmi Gazete oranlarını takip et.",
+        "seslendirme": "Yıl sonundan önce kayıt bütçeni korur.",
+        "gorsel": "para",
+        "efekt": "",
+        "ton": "yesil",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "sonuc",
+        "baslik": "Yurt dışından telefon getirmek hala mantıklı mı?",
+        "metin": "Bu tabloyu kaydet, lazım olacak.",
+        "seslendirme": "Bu tabloyu kaydet, lazım olacak. Hangisini hesaplayalım? Yorumlara yaz, seçtiğini biz hesaplayalım.",
+        "gorsel": "telefon",
+        "efekt": "cink",
+        "ton": "",
+        "etiket": "",
+        "sure": 0.0
+      }
+    ],
+    "caption": "Yurt dışından telefon almanın maliyeti 2027'de el yakıyor! Resmi Gazete'de yayımlanan %27,83'lük yeniden değerleme oranıyla birlikte IMEI kayıt ücreti ve çıkış harçlarının bütçene yükünü kalem kalem hesapladık.\n\nKasım 2026 fiyatlarıyla hazırlanan bu analizde, toplam maliyetin asgari ücretle kaç gününe denk geldiğini gördün mü?\n\nYurt dışından telefon getirmek sence hala mantıklı mı, yoksa yerel pazar daha mı avantajlı? Düşüncelerini yorumlarda paylaş!\n\nKaynaklar:\n- LOG (Resmi Gazete Verileri)\n- İSMMMO Mevzuat Sirküleri\n- Webrazzi\n\nFiyat tarihi: Kasım 2026 (Enflasyon ve yeni düzenlemeler nedeniyle değişiklik gösterebilir.)",
+    "hashtagler": [
+      "gercekmaliyet",
+      "imei",
+      "telefon",
+      "ekonomi",
+      "2027"
+    ],
+    "tiktok_aciklama": "2027 IMEI kayıt ücreti 69.358 TL oldu! Yurt dışından telefon getirmek hala mantıklı mı? Yorumlarda buluşalım.",
+    "tiktok_hashtagler": [
+      "gercekmaliyet",
+      "imei",
+      "telefon",
+      "ekonomi"
+    ],
+    "youtube_baslik": "2027 IMEI Kayıt Ücreti Ne Kadar Oldu? Gerçek Maliyet #11",
+    "youtube_aciklama": "Resmi Gazete'de yayımlanan yeniden değerleme oranı sonrasında 2027 yurt dışı telefon IMEI kayıt ücretinin bütçeye gerçek maliyetini hesapladık. Kasım 2026 fiyatlarıyla hazırlanan bu detaylı analizde toplam tutarı ve kalemleri inceledik. Gerçek Maliyet serisinin 11. bölümüdür.\n\nKaynaklar:\n- LOG: log.com.tr\n- İSMMMO Mevzuat Sirküleri\n- Webrazzi",
+    "youtube_etiketler": [
+      "imei kayıt ücreti 2027",
+      "yurt dışı telefon kayıt",
+      "gerçek maliyet",
+      "imei ücreti ne kadar",
+      "ekonomi analiz"
+    ],
+    "yorum_sorusu": "Yurt dışından telefon getirmek sence hala mantıklı mı?",
+    "alt_text": "2027 yılı IMEI kayıt ücreti ve yurt dışı çıkış harcı maliyet tablosu"
+  },
+  "durum": "reddedildi",
+  "red_nedeni": "4 denemede tüm kontrollerden geçemedi"
+}

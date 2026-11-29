@@ -1,0 +1,376 @@
+{
+  "id": "20261129-0735-2",
+  "olusturma": "2026-11-29T07:35:26.811348+03:00",
+  "fikir": {
+    "konu": "Abonelik ve Kamu Borçlarında Gecikme Zammı Oranı",
+    "aci": "Elektrik, su ve doğal gaz faturalarını geciktirmenin yeni aylık faiz yükünün cebe yansıması",
+    "format": "reel",
+    "veri_ihtiyaci": "Eski gecikme zammı oranı (%3,7) ile yeni güncellenen oran (%3,2) karşılaştırması",
+    "hedef_duygu": "merak",
+    "neden_simdi": "Resmi Gazete kararıyla tüketici aboneliklerinde aylık gecikme zammı üst sınırı %3,2'ye indirildi",
+    "beklenen_etki": "kaydetme",
+    "hook_bankasi_index": 4,
+    "alt_seri": "",
+    "izleyici": "",
+    "puan": 90
+  },
+  "kontroller": [
+    {
+      "deneme": 1,
+      "format_grafik_denetimi": [
+        "Sahne 4 (ekran): '100.000 TL' tablodaki hiçbir rakamla eşleşmiyor",
+        "Sahne 6 (ekran): '100.000 TL' tablodaki hiçbir rakamla eşleşmiyor"
+      ]
+    },
+    {
+      "deneme": 2,
+      "format_grafik_denetimi": [],
+      "renk_dengesi": {
+        "baskin": 61.4,
+        "ikincil": 29.6,
+        "vurgu": 6.6,
+        "yazi": 2.4
+      },
+      "mudur": {
+        "puanlar": {
+          "hook_gucu": 22,
+          "deger": 18,
+          "rakam_dogrulugu": 20,
+          "akis_ve_tutma": 9,
+          "ozgunluk": 9,
+          "platform_metinleri": 5,
+          "gorsel_okunurluk": 9
+        },
+        "toplam": 92,
+        "karar": "ONAY",
+        "tutar_mi": "Güncel Resmî Gazete kararına dayanan somut bir faiz indirimi ve net bir tasarruf kalemi sunduğu için finans/borç nişinde hızla kaydedilir ve paylaşılır. 100.000 TL üzerinden yapılan net kıyaslama izleyicinin kendi borcunu oranlamasını kolaylaştırıyor.",
+        "rakam_hatalari": [],
+        "geri_bildirim": ""
+      },
+      "senkron_kontrolu": [],
+      "ses_denetimi": [],
+      "sanat_yonetmeni": {
+        "puan": 100,
+        "gecti": true,
+        "sorunlar": [],
+        "yazim_hatalari": []
+      },
+      "bas_mudur": {
+        "puan": 92,
+        "karar": "YAYINLA",
+        "gerekce": "Güncel Resmi Gazete kararına dayanan oran değişimi ve 100.000 TL üzerinden yapılan net maliyet karşılaştırması marka ilkelerimize tam uyum sağlamaktadır. Kaynaklar eksiksiz belirtilmiş, hesaplamalar tablolarda tam tutmuş ve hedef kitleye net bir veri sunulmuştur.",
+        "duzeltmeler": [],
+        "seri_uyumu": true
+      }
+    }
+  ],
+  "veri": {
+    "baslik": "Abonelik ve Kamu Borcu Gecikme Zammı Karşılaştırması",
+    "fiyat_tarihi": "Kasım 2026",
+    "hesap_donemi": "1 ay",
+    "secenekler": [
+      {
+        "ad": "Eski Oran (%3,7)",
+        "kalemler": [
+          {
+            "kalem": "100.000 TL Borç Aylık Faiz",
+            "tutar_tl": 3700.0,
+            "aciklama": "100.000 TL borç üzerinden %3,7 eski oran ile aylık maliyet",
+            "kaynak": "Deniz Yılmaz - Vergi | SGK | Muhasebe Rehberi on Instagram (https://www.instagram.com/reel/DgSn2ccNqzU)",
+            "tahmini": false
+          },
+          {
+            "kalem": "Dönemsel Ek Maliyet",
+            "tutar_tl": 0.0,
+            "aciklama": "Metinde ek gizli maliyet kalemi bulunmadığından 0 alınmıştır",
+            "kaynak": "Abonelik Gecikme Zammı Üst Sınırı %3,2 (2026) (https://halilbakirci.av.tr/abonelik-faturasi-gecikme-zammi-en-fazla-ne-kadar-yuzde-3-7-2026)",
+            "tahmini": true
+          }
+        ],
+        "toplam_tl": 3700.0
+      },
+      {
+        "ad": "Yeni Oran (%3,2)",
+        "kalemler": [
+          {
+            "kalem": "100.000 TL Borç Aylık Faiz",
+            "tutar_tl": 3200.0,
+            "aciklama": "100.000 TL borç üzerinden %3,2 yeni oran ile aylık maliyet",
+            "kaynak": "Deniz Yılmaz - Vergi | SGK | Muhasebe Rehberi on Instagram (https://www.instagram.com/reel/DgSn2ccNqzU)",
+            "tahmini": false
+          },
+          {
+            "kalem": "Dönemsel Ek Maliyet",
+            "tutar_tl": 0.0,
+            "aciklama": "Metinde ek gizli maliyet kalemi bulunmadığından 0 alınmıştır",
+            "kaynak": "Abonelik Gecikme Zammı Üst Sınırı %3,2 (2026) (https://halilbakirci.av.tr/abonelik-faturasi-gecikme-zammi-en-fazla-ne-kadar-yuzde-3-7-2026)",
+            "tahmini": true
+          }
+        ],
+        "toplam_tl": 3200.0
+      }
+    ],
+    "varsayimlar": [
+      "Kasım 2026 tarihli Resmî Gazete kararı baz alınmıştır.",
+      "100.000 TL anapara örneği üzerinden aylık maliyetler hesaplanmıştır."
+    ],
+    "kaynaklar": [
+      "Abonelik Gecikme Zammı Üst Sınırı %3,2 (2026) - https://halilbakirci.av.tr/abonelik-faturasi-gecikme-zammi-en-fazla-ne-kadar-yuzde-3-7-2026",
+      "Deniz Yılmaz - Vergi | SGK | Muhasebe Rehberi on Instagram - https://www.instagram.com/reel/DgSn2ccNqzU",
+      "Cumhuriyet - https://www.cumhuriyet.com.tr/ekonomi/odeme-guclugu-buyuyunce-oranlar-asagi-cekildi-kamu-borclarinda-tecil-faizi-ve-gecikme-zammi-dustu-2560192"
+    ],
+    "sonuc": "Aylık gecikme zammı oranının %3,7'den %3,2'ye düşmesiyle 100.000 TL borç için aylık maliyet 500 TL azalmıştır.",
+    "guven": "yuksek"
+  },
+  "kaynak_dogrulama": {
+    "kaynak_dogrulama": {
+      "kalemler": [
+        {
+          "secenek": "Eski Oran (%3,7)",
+          "kalem": "100.000 TL Borç Aylık Gecikme Zammı: 3,700.00 TL",
+          "durum": "hesaplanan",
+          "alinti": "100.000 TL x %3,7 = 3.700 TL",
+          "aciklama": "100.000 TL ana para ile %3,7 aylık eski oran çarpılarak 3.700 TL tutarına ulaşıldığı kaynak metinlerde ve hesap formülünde doğrulanmıştır."
+        },
+        {
+          "secenek": "Yeni Oran (%3,2)",
+          "kalem": "100.000 TL Borç Aylık Gecikme Zammı: 3,200.00 TL",
+          "durum": "hesaplanan",
+          "alinti": "100.000 TL x %3,2 = 3.200 TL",
+          "aciklama": "100.000 TL ana para ile %3,2 aylık yeni oran çarpılarak 3.200 TL tutarına ulaşıldığı kaynak metinlerde ve hesap formülünde doğrulanmıştır."
+        }
+      ],
+      "tarih_guncel_mi": true,
+      "ozet": "Tabloda yer alan eski ve yeni gecikme zammı oranları ile 100.000 TL üzerinden yapılan aylık tutar hesaplamaları, sunulan Kasım 2026 tarihli Resmi Gazete ve uzman kaynak verileriyle birebir uyuşmaktadır."
+    },
+    "sorunlar": []
+  },
+  "hook_secenekleri": {
+    "hooklar": [
+      {
+        "metin": "100.000 TL borç için Kasım 2026'da ödeyeceğin aylık faiz 3.200 TL 📊",
+        "teknik": "şaşırtıcı toplam rakam",
+        "puan": 95,
+        "gerekce": "Kasım 2026 fiyatlarıyla 100.000 TL anapara üzerinden güncel aylık faiz yükünü net bir rakamla ve kaynaklı olarak vererek kaydırmayı durdurur."
+      },
+      {
+        "metin": "Abonelik borcunu geciktirmenin Kasım 2026'daki gizli maliyeti nedir?",
+        "teknik": "gizli maliyet",
+        "puan": 85,
+        "gerekce": "Gecikme zammı oranındaki değişimin bütçeye etkisini merak uyandıran bir soruyla ele alır."
+      },
+      {
+        "metin": "Eski oran %3,7 mi, yeni oran %3,2 mi? 100.000 TL'de fark ne kadar?",
+        "teknik": "A mı B mi ikilemi",
+        "puan": 88,
+        "gerekce": "İki oran arasındaki farkı doğrudan 100.000 TL borç üzerinden sorarak izleyicinin karşılaştırmayı takip etmesini sağlar."
+      },
+      {
+        "metin": "Gecikme zammı düştü diye borç ödemeyi ertelemek karlı mı?",
+        "teknik": "yaygın inanışa karşı çıkmak",
+        "puan": 82,
+        "gerekce": "Oranın %3,7'den %3,2'ye düşmesinin borçlu üzerindeki gerçek maliyet etkisini sorgulatır."
+      },
+      {
+        "metin": "100.000 TL kamu ve abonelik borcunun aylık faizi kaça düştü? 💸",
+        "teknik": "doğrudan soru",
+        "puan": 90,
+        "gerekce": "Hedef kitleye doğrudan yöneltilen net bir soru ile Kasım 2026 güncel oranına dikkat çeker."
+      },
+      {
+        "metin": "Kasım 2026'da 100.000 TL borç faizi için cebinden tam kaç TL çıkıyor?",
+        "teknik": "kişisel hesap",
+        "puan": 87,
+        "gerekce": "Bireysel bütçeye etkisini somut bir anapara örneğiyle hesaplayarak merak uyandırır."
+      },
+      {
+        "metin": "Yeni gecikme zammı oranı ve 100.000 TL borcun aylık 2 kalemde maliyeti 📊",
+        "teknik": "liste vaadi",
+        "puan": 80,
+        "gerekce": "Eski ve yeni oranlar arasındaki iki kalemlik net karşılaştırmayı vadeder."
+      },
+      {
+        "metin": "Resmi Gazete kararıyla 1 Aralık'ta değişen abonelik gecikme faizini biliyor musun?",
+        "teknik": "zaman baskısı / zam gündemi",
+        "puan": 92,
+        "gerekce": "Güncel Resmi Gazete kararı ve tarih vurgusuyla içeriğin güncelliğini ve aciliyetini hissettirir."
+      }
+    ],
+    "secilen_index": 0
+  },
+  "seri_no": 12,
+  "taslak": {
+    "hook": "100.000,00 TL borç için Kasım 2026'da ödeyeceğin aylık faiz 3.200,00 TL",
+    "slaytlar": [
+      {
+        "tur": "metin",
+        "baslik": "Gerçek Maliyet",
+        "metin": "Bunun gerçek maliyetini hesapladık.",
+        "seslendirme": "Bunun gerçek maliyetini hesapladık.",
+        "gorsel": "para",
+        "efekt": "whoosh",
+        "ton": "",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "metin",
+        "baslik": "Gecikme Zammı",
+        "metin": "Kasım 2026 Resmî Gazete kararı",
+        "seslendirme": "Resmi Gazete kararıyla oranlar güncellendi.",
+        "gorsel": "elektrik",
+        "efekt": "pop",
+        "ton": "",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "metin",
+        "baslik": "Eski Oran",
+        "metin": "Yüzde 3,7 eski aylık oran",
+        "seslendirme": "Eski aylık gecikme zammı yüzde 3,7 idi.",
+        "gorsel": "para",
+        "efekt": "darbe",
+        "ton": "kirmizi",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "metin",
+        "baslik": "Eski Tutar",
+        "metin": "3.700,00 TL eski aylık faiz",
+        "seslendirme": "100 bin lira borç için 3.700 lira ödüyordun.",
+        "gorsel": "para",
+        "efekt": "kasa",
+        "ton": "kirmizi",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "metin",
+        "baslik": "Yeni Oran",
+        "metin": "Yüzde 3,2 yeni aylık oran",
+        "seslendirme": "Yeni oran yüzde 3,2'ye düşürüldü.",
+        "gorsel": "para",
+        "efekt": "cink",
+        "ton": "yesil",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "metin",
+        "baslik": "Yeni Tutar",
+        "metin": "3.200,00 TL yeni aylık faiz",
+        "seslendirme": "100 bin lira borç için aylık 3.200 lira ödüyorsun.",
+        "gorsel": "para",
+        "efekt": "kasa",
+        "ton": "yesil",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "grafik",
+        "baslik": "Abonelik ve Kamu Borcu Gecikme Zammı Karşılaştırması",
+        "metin": "Kasım 2026 fiyatlarıyla",
+        "seslendirme": "Kasım 2026 verileriyle aylık fark 500 lira.",
+        "gorsel": "para",
+        "efekt": "whoosh",
+        "ton": "",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "reveal",
+        "baslik": "GERÇEK MALİYET",
+        "metin": "Asgari ücretle yaklaşık 4 saat çalışma.",
+        "seslendirme": "Yani asgari ücretle yaklaşık 4 saat çalışma.",
+        "gorsel": "para",
+        "efekt": "cink",
+        "ton": "yesil",
+        "etiket": "AYLIK FARK",
+        "sure": 0.0
+      },
+      {
+        "tur": "metin",
+        "baslik": "Tasarruf İpucu",
+        "metin": "Faturalarını zamanında öde",
+        "seslendirme": "Gecikme zammından kaçınmak için ödemelerini takip et.",
+        "gorsel": "elektrik",
+        "efekt": "pop",
+        "ton": "",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "sonuc",
+        "baslik": "Borçlarını zamanında ödüyor musun?",
+        "metin": "Bu tabloyu kaydet, lazım olacak.",
+        "seslendirme": "Bu tabloyu kaydet, lazım olacak. Borçlarını zamanında ödüyor musun? Hangisini hesaplayalım? Yorumlara yaz, seçtiğini biz hesaplayalım.",
+        "gorsel": "para",
+        "efekt": "cink",
+        "ton": "",
+        "etiket": "",
+        "sure": 0.0
+      }
+    ],
+    "caption": "Elektrik, su ve doğal gaz faturalarını geciktirmenin yeni aylık faiz yükünü hesapladık 💸📊\n\nResmi Gazete kararıyla tüketici aboneliklerinde aylık gecikme zammı üst sınırı %3,2'ye indirildi. Eski %3,7 oranıyla 100.000,00 TL borç için aylık 3.700,00 TL ödenirken, yeni oranla bu tutar 3.200,00 TL'ye geriledi.\n\nBorçlarını zamanında ödüyor musun?\n\nKaynaklar:\n- Abonelik Gecikme Zammı Üst Sınırı %3,2 (2026) - halilbakirci.av.tr\n- Deniz Yılmaz - Vergi | SGK | Muhasebe Rehberi\n- Cumhuriyet\n\nKasım 2026 fiyatlarıyla hesaplanmıştır.",
+    "hashtagler": [
+      "gercekmaliyet",
+      "fatura",
+      "gecikmezammi",
+      "ekonomi",
+      "borc"
+    ],
+    "tiktok_aciklama": "Abonelik ve kamu borçlarında gecikme zammı düştü! 100.000,00 TL borcun aylık maliyeti ne kadar oldu? Yorumlarda buluşalım 💸",
+    "tiktok_hashtagler": [
+      "gercekmaliyet",
+      "fatura",
+      "gecikmezammi",
+      "ekonomi",
+      "borc"
+    ],
+    "youtube_baslik": "Abonelik ve Kamu Borcu Gecikme Zammı Gerçek Maliyeti #12",
+    "youtube_aciklama": "Elektrik, su ve doğal gaz faturalarını geciktirmenin yeni aylık faiz yükünü hesapladık. Kasım 2026 Resmî Gazete kararıyla tüketici aboneliklerinde aylık gecikme zammı üst sınırı %3,2'ye indirildi. Gerçek Maliyet #12.\n\nKaynaklar: halilbakirci.av.tr, Deniz Yılmaz Muhasebe Rehberi, Cumhuriyet.",
+    "youtube_etiketler": [
+      "gerçek maliyet",
+      "gecikme zammı",
+      "fatura faizi",
+      "elektrik faturası",
+      "su faturası",
+      "borç faizi",
+      "ekonomi 2026"
+    ],
+    "yorum_sorusu": "Borçlarını zamanında ödüyor musun?",
+    "alt_text": "Abonelik ve kamu borcu gecikme zammı karşılaştırma tablosu"
+  },
+  "mudur": {
+    "puanlar": {
+      "hook_gucu": 22,
+      "deger": 18,
+      "rakam_dogrulugu": 20,
+      "akis_ve_tutma": 9,
+      "ozgunluk": 9,
+      "platform_metinleri": 5,
+      "gorsel_okunurluk": 9
+    },
+    "toplam": 92,
+    "karar": "ONAY",
+    "tutar_mi": "Güncel Resmî Gazete kararına dayanan somut bir faiz indirimi ve net bir tasarruf kalemi sunduğu için finans/borç nişinde hızla kaydedilir ve paylaşılır. 100.000 TL üzerinden yapılan net kıyaslama izleyicinin kendi borcunu oranlamasını kolaylaştırıyor.",
+    "rakam_hatalari": [],
+    "geri_bildirim": ""
+  },
+  "bas_mudur": {
+    "puan": 92,
+    "karar": "YAYINLA",
+    "gerekce": "Güncel Resmi Gazete kararına dayanan oran değişimi ve 100.000 TL üzerinden yapılan net maliyet karşılaştırması marka ilkelerimize tam uyum sağlamaktadır. Kaynaklar eksiksiz belirtilmiş, hesaplamalar tablolarda tam tutmuş ve hedef kitleye net bir veri sunulmuştur.",
+    "duzeltmeler": [],
+    "seri_uyumu": true
+  },
+  "video": "media/generated/20261129-0735-2/video.mp4",
+  "gorseller": [
+    "media/generated/20261129-0735-2/sahne1.jpg"
+  ],
+  "durum": "kuyrukta",
+  "planlanan_zaman": "2026-11-29T20:30:00+03:00",
+  "alt_seri": ""
+}
