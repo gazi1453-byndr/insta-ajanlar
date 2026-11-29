@@ -1,6 +1,6 @@
 {
   "engelli": true,
-  "mesaj": "GET me/accounts: API access blocked. (kod 200)",
+  "mesaj": "GET me/accounts: Invalid OAuth access token - Cannot parse access token [token türü: ?..., uzunluk 61] (kod 190)",
   "ilk": "2026-11-28T21:10:19.156230+03:00",
-  "son": "2026-11-29T14:29:33.912337+03:00"
+  "son": "2026-11-29T15:06:31.425389+03:00"
 }
