@@ -94,6 +94,8 @@ def kontrol() -> None:
         info = ig.account_info()
         print(f"✓ Hesap bilgisi: {info.get('followers_count')} takipçi, {info.get('media_count')} gönderi")
         print(f"✓ Son medya okunabiliyor: {len(ig.recent_media(3))} adet")
+    except ig.InstagramBlocked as e:  # Meta/token sorunu: tek issue mekanizması bildirir, e-posta atma
+        print("✗ Instagram (erişim/token):", e)
     except Exception as e:
         ok = False
         print("✗ Instagram:", e)

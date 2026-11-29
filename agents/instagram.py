@@ -65,7 +65,8 @@ def _page_id() -> str:
 
 
 def _token() -> str:
-    t = os.environ.get("IG_ACCESS_TOKEN")
+    # yapıştırırken gelen boşluk, satır sonu ya da tırnaklar token'ı okunamaz yapıyor (kod 190)
+    t = (os.environ.get("IG_ACCESS_TOKEN") or "").strip().strip("\"'").strip()
     if not t:
         raise InstagramError("IG_ACCESS_TOKEN tanımlı değil")
     return t
