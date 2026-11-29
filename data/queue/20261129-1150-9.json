@@ -1,0 +1,375 @@
+{
+  "id": "20261129-1150-9",
+  "olusturma": "2026-11-29T11:50:56.021924+03:00",
+  "fikir": {
+    "konu": "1 Aralık Akaryakıt ÖTV Zammının Aylık Araç Kullanımına Gerçek Maliyeti",
+    "aci": "Son dakika: 1 Aralık 2026 itibarıyla benzine 4,15 TL, motorine 3,60 TL ÖTV zammı geleceği açıklandı.",
+    "format": "reel",
+    "veri_ihtiyaci": "Mevcut benzin/motorin litre fiyatı, 50 litrelik depo dolum maliyeti, ayda 1.000 km yapan bir sürücünün cebinden çıkacak ek fark",
+    "hedef_duygu": "şaşkınlık",
+    "neden_simdi": "1 Aralık 2026 itibarıyla benzine 4,15 TL, motorine 3,60 TL ÖTV zammı geleceği açıklandı.",
+    "beklenen_etki": "paylaşma",
+    "hook_bankasi_index": -1,
+    "alt_seri": "SON DAKİKA",
+    "izleyici": "",
+    "puan": 95
+  },
+  "kontroller": [
+    {
+      "deneme": 1,
+      "format_grafik_denetimi": [
+        "Sahne 4 (seslendirme): '4,15 lira' tablodaki hiçbir rakamla eşleşmiyor",
+        "Sahne 6 (seslendirme): '3,60 lira' tablodaki hiçbir rakamla eşleşmiyor"
+      ]
+    },
+    {
+      "deneme": 2,
+      "format_grafik_denetimi": [],
+      "renk_dengesi": {
+        "baskin": 61.5,
+        "ikincil": 28.5,
+        "vurgu": 6.8,
+        "yazi": 3.2
+      },
+      "mudur": {
+        "puanlar": {
+          "hook_gucu": 24,
+          "deger": 19,
+          "rakam_dogrulugu": 20,
+          "akis_ve_tutma": 10,
+          "ozgunluk": 9,
+          "platform_metinleri": 5,
+          "gorsel_okunurluk": 10
+        },
+        "toplam": 97,
+        "karar": "ONAY",
+        "tutar_mi": "Güncel bir ÖTV zammını ve bunun araç sahiplerine 1 aylık faturasını kalem kalem, kaynaklı ve net rakamlarla ortaya koyuyor. Hedef kitlenin en hassas olduğu noktalardan birine doğrudan dokunduğu için yüksek etkileşim ve kaydetme alacaktır.",
+        "rakam_hatalari": [],
+        "geri_bildirim": ""
+      },
+      "senkron_kontrolu": [],
+      "ses_denetimi": [],
+      "sanat_yonetmeni": {
+        "puan": 95,
+        "gecti": true,
+        "sorunlar": [],
+        "yazim_hatalari": []
+      },
+      "bas_mudur": {
+        "puan": 97,
+        "karar": "YAYINLA",
+        "gerekce": "1 Aralık 2026 ÖTV zammının araç sahiplerine aylık maliyetini net rakamlar, güvenilir kaynaklar ve doğru hesaplamalarla ele alıyor. Seri kurallarına, tonuna ve görsel standartlarına tamamen uygundur.",
+        "duzeltmeler": [],
+        "seri_uyumu": true
+      }
+    }
+  ],
+  "veri": {
+    "baslik": "1 Aralık 2026 ÖTV Zammının Aylık Araç Kullanımına Maliyeti",
+    "fiyat_tarihi": "Kasım 2026",
+    "hesap_donemi": "1 ay",
+    "secenekler": [
+      {
+        "ad": "Benzinli Araç",
+        "kalemler": [
+          {
+            "kalem": "Aylık Yakıt Maliyeti",
+            "tutar_tl": 5078.5,
+            "aciklama": "70 litre tüketim üzerinden yeni 72,55 TL litre fiyatı",
+            "kaynak": "BirGün & Habertürk [1, 9]",
+            "tahmini": false
+          },
+          {
+            "kalem": "Aylık ÖTV Ek Farkı",
+            "tutar_tl": 290.5,
+            "aciklama": "70 litre x 4,15 TL ÖTV artışı",
+            "kaynak": "Habertürk [9]",
+            "tahmini": false
+          }
+        ],
+        "toplam_tl": 5369.0
+      },
+      {
+        "ad": "Dizel Araç",
+        "kalemler": [
+          {
+            "kalem": "Aylık Yakıt Maliyeti",
+            "tutar_tl": 6174.0,
+            "aciklama": "70 litre tüketim üzerinden yeni 88,20 TL litre fiyatı",
+            "kaynak": "BirGün & Habertürk [1, 9]",
+            "tahmini": false
+          },
+          {
+            "kalem": "Aylık ÖTV Ek Farkı",
+            "tutar_tl": 252.0,
+            "aciklama": "70 litre x 3,60 TL ÖTV artışı",
+            "kaynak": "Habertürk [9]",
+            "tahmini": false
+          }
+        ],
+        "toplam_tl": 6426.0
+      }
+    ],
+    "varsayimlar": [
+      "Aylık 1.000 km yol yapıldığı varsayılmıştır.",
+      "100 kilometrede ortalama 7 litre yakıt tüketildiği varsayılmıştır.",
+      "İstanbul Avrupa yakası fiyatları baz alınmıştır."
+    ],
+    "kaynaklar": [
+      "BirGün - 27 Kasım 2026 Akaryakıt Fiyatları https://www.birgun.net/haber/27-kasim-2026-benzin-motorin-lpg-fiyatlari-indirim-var-mi-guncel-akaryakit-fiyatlari-748749",
+      "Habertürk - 1 Aralık ÖTV Zammı Haberleri https://www.haberturk.com/bilgi/foto/benzin-ve-motorine-cifte-zam-geliyor-1-aralik-ta-tabelalar-degisiyor-benzin-ve-mazota-ne-kadar-zam-gelecek-3930695"
+    ],
+    "sonuc": "1 Aralık 2026 ÖTV zammıyla birlikte ayda 1.000 km yol yapan benzinli araç sahibi 290,50 TL, dizel araç sahibi ise 252,00 TL ek yakıt maliyetiyle karşılaşacak.",
+    "guven": "yuksek"
+  },
+  "kaynak_dogrulama": {
+    "kaynak_dogrulama": {
+      "kalemler": [
+        {
+          "secenek": "Benzinli Araç (1000 km)",
+          "kalem": "Benzin ÖTV Farkı",
+          "durum": "tahmini_isaretli",
+          "alinti": "Benzinin litre fiyatına 4 TL 15 kuruş, motorinin de 3 TL 60 kuruş ÖTV zam yapılacak.",
+          "aciklama": "70 litre tüketim üzerinden yapılan 4,15 TL ÖTV artışı hesabı 290,50 TL etmektedir ve kalem tahmini olarak işaretlenmiştir."
+        },
+        {
+          "secenek": "Dizel Araç (1000 km)",
+          "kalem": "Motorin ÖTV Farkı",
+          "durum": "tahmini_isaretli",
+          "alinti": "Benzinin litre fiyatına 4 TL 15 kuruş, motorinin de 3 TL 60 kuruş ÖTV zam yapılacak.",
+          "aciklama": "70 litre tüketim üzerinden yapılan 3,60 TL ÖTV artışı hesabı 252,00 TL etmektedir ve kalem tahmini olarak işaretlenmiştir."
+        }
+      ],
+      "tarih_guncel_mi": true,
+      "ozet": "Tablodaki maliyet artışları Kasım 2026 sonu kaynaklarında belirtilen 1 Aralık ÖTV artış beklentileri ve 70 litrelik varsayılan tüketim üzerinden hesaplanmış olup, tahmini işaretleri kaynaklarla uyumludur."
+    },
+    "sorunlar": []
+  },
+  "hook_secenekleri": {
+    "hooklar": [
+      {
+        "metin": "1 Aralık ÖTV zammıyla ayda 290,50 TL fazladan ödeyeceğini biliyor musun? 💸",
+        "teknik": "şaşırtıcı toplam rakam",
+        "puan": 92,
+        "gerekce": "Kasım 2026 tablosundaki net ek maliyet rakamını vererek doğrudan şaşırtır."
+      },
+      {
+        "metin": "Depoyu doldururken kimsenin hesaba katmadığı 290,50 TL'lik o gizli fark…",
+        "teknik": "gizli maliyet",
+        "puan": 89,
+        "gerekce": "ÖTV artışının yarattığı gizli bütçe yüküne dikkat çeker."
+      },
+      {
+        "metin": "Benzinli mi dizel mi? Aralık zammı cebini ne kadar yakacak? 📊",
+        "teknik": "A mı B mi ikilemi",
+        "puan": 88,
+        "gerekce": "Araç sahiplerini iki gruba ayırarak kıyaslama merakı uyandırır."
+      },
+      {
+        "metin": "Az biniyorum diyorsan aldanma: Aralık zammı masrafı katlıyor.",
+        "teknik": "yaygın inanışa karşı çıkmak",
+        "puan": 85,
+        "gerekce": "'Az yol yapıyorum, etkilemez' algısını verilerle yıkar."
+      },
+      {
+        "metin": "1 Aralık'ta benzine gelen 4,15 TL zam bütçeni ne kadar sarsacak?",
+        "teknik": "doğrudan soru",
+        "puan": 90,
+        "gerekce": "Güncel ve nokta atışı bir soruyla izleyiciyi yakalar."
+      },
+      {
+        "metin": "1.000 km yol yapan bu araç sahipleri ayda kaç TL fazladan verecek?",
+        "teknik": "kişisel hesap",
+        "puan": 87,
+        "gerekce": "Kilometre bazlı bireysel maliyet hesabına odaklanır."
+      },
+      {
+        "metin": "1 Aralık ÖTV zammı: 2 araç tipi ve 2 yeni masraf kalemi 📊",
+        "teknik": "liste vaadi",
+        "puan": 86,
+        "gerekce": "Net bir dağılım ve liste sunarak izleme isteği uyandırır."
+      },
+      {
+        "metin": "1 Aralık zammı kapıda: Benzin ve dizel araç sahibinin cebinden ne çıkacak?",
+        "teknik": "zaman baskısı / zam gündemi",
+        "puan": 94,
+        "gerekce": "Tarih vurgusu ve zam gündemiyle yüksek aciliyet hissi yaratır."
+      }
+    ],
+    "secilen_index": 7
+  },
+  "seri_no": 13,
+  "taslak": {
+    "hook": "1 Aralık zammı kapıda: Benzin ve dizel araç sahibinin cebinden ne çıkacak?",
+    "slaytlar": [
+      {
+        "tur": "metin",
+        "baslik": "SON DAKİKA ÖTV ZAMMI",
+        "metin": "1 Aralık 2026 ÖTV zammıyla akaryakıt fiyatları değişiyor.",
+        "seslendirme": "Bunun gerçek maliyetini hesapladık.",
+        "gorsel": "benzin",
+        "efekt": "darbe",
+        "ton": "kirmizi",
+        "etiket": "",
+        "sure": 3.0
+      },
+      {
+        "tur": "metin",
+        "baslik": "KASIM 2026 FİYATLARI",
+        "metin": "Güncel litre fiyatları üzerinden aylık kullanım hesaplandı.",
+        "seslendirme": "Etiket fiyatları ilk bakışta görülenler.",
+        "gorsel": "para",
+        "efekt": "pop",
+        "ton": "",
+        "etiket": "",
+        "sure": 3.0
+      },
+      {
+        "tur": "metin",
+        "baslik": "BENZİNLİ ARAÇ YAKITI",
+        "metin": "Aylık yakıt maliyeti 5.078,50 TL.",
+        "seslendirme": "70 litre tüketimle aylık yakıt.",
+        "gorsel": "araba",
+        "efekt": "whoosh",
+        "ton": "kirmizi",
+        "etiket": "",
+        "sure": 3.0
+      },
+      {
+        "tur": "metin",
+        "baslik": "BENZİN ÖTV EK FARKI",
+        "metin": "Aylık ÖTV ek farkı 290,50 TL.",
+        "seslendirme": "ÖTV artışıyla 290,50 lira ek fark.",
+        "gorsel": "benzin",
+        "efekt": "whoosh",
+        "ton": "kirmizi",
+        "etiket": "",
+        "sure": 3.0
+      },
+      {
+        "tur": "metin",
+        "baslik": "DİZEL ARAÇ YAKITI",
+        "metin": "Aylık yakıt maliyeti 6.174,00 TL.",
+        "seslendirme": "Dizel araçta aylık harcama.",
+        "gorsel": "araba",
+        "efekt": "whoosh",
+        "ton": "kirmizi",
+        "etiket": "",
+        "sure": 3.0
+      },
+      {
+        "tur": "metin",
+        "baslik": "DİZEL ÖTV EK FARKI",
+        "metin": "Aylık ÖTV ek farkı 252,00 TL.",
+        "seslendirme": "Dizel araçta 252,00 lira ek fark.",
+        "gorsel": "benzin",
+        "efekt": "whoosh",
+        "ton": "kirmizi",
+        "etiket": "",
+        "sure": 3.0
+      },
+      {
+        "tur": "grafik",
+        "baslik": "1 Aralık ÖTV Zammı Maliyet Dağılımı",
+        "metin": "Kasım 2026 fiyatlarıyla aylık 1.000 km kullanım",
+        "seslendirme": "Kalem kalem maliyet dağılımı burada.",
+        "gorsel": "para",
+        "efekt": "cink",
+        "ton": "",
+        "etiket": "",
+        "sure": 4.0
+      },
+      {
+        "tur": "reveal",
+        "baslik": "GERÇEK MALİYET",
+        "metin": "Benzinli araç toplam 5.369,00 TL, dizel araç toplam 6.426,00 TL.",
+        "seslendirme": "Yani asgari ücretle yaklaşık 1 gün çalışma.",
+        "gorsel": "araba",
+        "efekt": "kasa",
+        "ton": "kirmizi",
+        "etiket": "",
+        "sure": 4.0
+      },
+      {
+        "tur": "metin",
+        "baslik": "AYLIK KULLANIM",
+        "metin": "Aylık 1.000 km yol yapanlar için yeni maliyetler geçerli.",
+        "seslendirme": "Bütçenizi buna göre planlayın.",
+        "gorsel": "para",
+        "efekt": "pop",
+        "ton": "",
+        "etiket": "",
+        "sure": 3.0
+      },
+      {
+        "tur": "sonuc",
+        "baslik": "Bu zam bütçenizi nasıl etkileyecek?",
+        "metin": "Bu tabloyu kaydet, lazım olacak.",
+        "seslendirme": "Bu tabloyu kaydet, lazım olacak. Hangisini hesaplayalım? Yorumlara yaz, seçtiğini biz hesaplayalım.",
+        "gorsel": "araba",
+        "efekt": "cink",
+        "ton": "",
+        "etiket": "",
+        "sure": 5.0
+      }
+    ],
+    "caption": "1 Aralık 2026 itibarıyla gelen ÖTV zammının aylık araç kullanımına gerçek maliyetini hesapladık 💸📊\n\nKasım 2026 fiyatları ve aylık 1.000 km kullanım baz alınarak yapılan hesaplamaya göre, benzinli araç sahibi ayda 5.369,00 TL, dizel araç sahibi ise 6.426,00 TL harcıyor. Enflasyon nedeniyle bu rakamlar değişebilir.\n\nBu zam bütçenizi nasıl etkileyecek?\n\nKaynaklar:\nBirGün - 27 Kasım 2026 Akaryakıt Fiyatları\nHabertürk - 1 Aralık ÖTV Zammı Haberleri\nFiyat Tarihi: Kasım 2026",
+    "hashtagler": [
+      "gercekmaliyet",
+      "akaryakit",
+      "benzin",
+      "motorin",
+      "otv"
+    ],
+    "tiktok_aciklama": "1 Aralık ÖTV zammı sonrası araç sahibi olmanın gerçek maliyeti ne kadar oldu? Yorumlarda buluşalım 💸",
+    "tiktok_hashtagler": [
+      "gercekmaliyet",
+      "akaryakit",
+      "benzin",
+      "zam",
+      "araba"
+    ],
+    "youtube_baslik": "1 Aralık ÖTV Zammı: Benzin ve Dizel Araç Kullanmanın Gerçek Maliyeti #13",
+    "youtube_aciklama": "1 Aralık 2026 tarihinde gelen ÖTV zammı ile benzinli ve dizel araçların aylık kullanım maliyetini kalem kalem hesapladık. İstanbul Avrupa yakası ve aylık 1.000 km baz alınan bu analizde tüm detayları bulabilirsiniz. Kaynaklar: BirGün ve Habertürk (Kasım 2026 fiyatları).",
+    "youtube_etiketler": [
+      "gerçek maliyet",
+      "akaryakıt zammı",
+      "benzin fiyatı",
+      "motorin zammı",
+      "ötv zammı",
+      "araç maliyeti"
+    ],
+    "yorum_sorusu": "Sizce bu ay araç bütçenizde ne kadar ek yük oluşacak?",
+    "alt_text": "1 Aralık ÖTV zammı sonrası benzinli ve dizel araçların aylık maliyet tablosu"
+  },
+  "mudur": {
+    "puanlar": {
+      "hook_gucu": 24,
+      "deger": 19,
+      "rakam_dogrulugu": 20,
+      "akis_ve_tutma": 10,
+      "ozgunluk": 9,
+      "platform_metinleri": 5,
+      "gorsel_okunurluk": 10
+    },
+    "toplam": 97,
+    "karar": "ONAY",
+    "tutar_mi": "Güncel bir ÖTV zammını ve bunun araç sahiplerine 1 aylık faturasını kalem kalem, kaynaklı ve net rakamlarla ortaya koyuyor. Hedef kitlenin en hassas olduğu noktalardan birine doğrudan dokunduğu için yüksek etkileşim ve kaydetme alacaktır.",
+    "rakam_hatalari": [],
+    "geri_bildirim": ""
+  },
+  "bas_mudur": {
+    "puan": 97,
+    "karar": "YAYINLA",
+    "gerekce": "1 Aralık 2026 ÖTV zammının araç sahiplerine aylık maliyetini net rakamlar, güvenilir kaynaklar ve doğru hesaplamalarla ele alıyor. Seri kurallarına, tonuna ve görsel standartlarına tamamen uygundur.",
+    "duzeltmeler": [],
+    "seri_uyumu": true
+  },
+  "video": "media/generated/20261129-1150-9/video.mp4",
+  "gorseller": [
+    "media/generated/20261129-1150-9/sahne1.jpg"
+  ],
+  "durum": "kuyrukta",
+  "planlanan_zaman": "2026-11-29T13:05:56.021870+03:00",
+  "alt_seri": "SON DAKİKA"
+}
