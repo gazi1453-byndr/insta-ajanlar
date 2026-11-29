@@ -85,6 +85,7 @@ uretim:
   revizyon_hakki: 3            # Kontrollerden geçemeyen içerik en fazla kaç kez düzeltilsin
   onay_esigi: 80               # Müdürün eşiği (100 üzerinden)
   bas_mudur_esigi: 85          # Baş Müdürün eşiği (daha yüksek, veto yetkili)
+  min_paylasim_arasi_saat: 3   # iki paylaşım arası en az (biriken gönderiler bu arayla çıkar)
   insan_onayi: false           # true: onaylanan içerik önce sana Pull Request olarak gelir,
                                #       sen "Merge" deyince yayın kuyruğuna girer.
 

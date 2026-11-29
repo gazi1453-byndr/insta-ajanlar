@@ -8,7 +8,7 @@ reposundaki dosyanın raw adresi kullanılır (repo public olmalı).
 from __future__ import annotations
 
 import os
-from datetime import datetime
+from datetime import datetime, timedelta
 
 from . import instagram as ig
 from . import qa
@@ -67,6 +67,15 @@ def run() -> int:
     if not due:
         log(AGENT, "Saati gelmiş içerik yok")
         return 0
+    # Art arda paylaşım erişimi bölüyor (28.11: 3-4 saat arayla 240-350, sıkışık 30-50 erişim).
+    # Biriken gönderiler (ör. API engeli sonrası) tek seferde değil, en az bu kadar arayla çıkar.
+    ara_saat = float((config().get("uretim") or {}).get("min_paylasim_arasi_saat", 3))
+    son = max((read_json(p).get("yayin_zamani", "") for p in PUBLISHED.glob("*.json")), default="")
+    if son and now() - datetime.fromisoformat(son) < timedelta(hours=ara_saat):
+        log(AGENT, f"Son paylaşımdan bu yana {ara_saat:g} saat geçmedi, {len(due)} gönderi bekliyor")
+        return 0
+    due.sort(key=lambda fp: fp[1]["planlanan_zaman"])
+    due = due[:1]  # bir çalışmada tek gönderi
     if not ig.configured() and not dry_run():
         raise RuntimeError("IG_ACCESS_TOKEN eksik")
 
