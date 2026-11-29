@@ -89,6 +89,9 @@ def _req(method: str, path: str, **params: Any) -> dict:
     if r.status_code >= 400 or "error" in data:
         err = data.get("error", {})
         msg = str(err.get("message", ""))
+        if err.get("code") == 190:  # tanı: yalnız tür öneki ve uzunluk (token'ın kendisi asla yazılmaz)
+            t = _token()
+            msg += f" [token türü: {t[:3] if t[:3].isalnum() else '?'}..., uzunluk {len(t)}]"
         if err.get("code") == 190 or (err.get("code") == 200 and "blocked" in msg.lower()):
             raise InstagramBlocked(f"{method} {path}: {msg} (kod {err.get('code')})")
         raise InstagramError(f"{method} {path}: {err.get('message', r.text)} (kod {err.get('code')})")
