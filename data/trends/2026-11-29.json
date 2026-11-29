@@ -1,0 +1,308 @@
+{
+  "tarih": "2026-11-29T05:47:38.779455+03:00",
+  "gundem": {
+    "maddeler": [
+      {
+        "konu": "Akaryakıtta 1 Aralık ÖTV Zammı Beklentisi",
+        "neden_simdi": "Sektör kaynaklarına göre 1 Aralık 2026'da benzine 4,15 TL, motorine 3,60 TL ÖTV zammı yansıyacak.",
+        "kanit": "Habertürk / Bigpara (29 Kasım 2026)",
+        "hook": "1 Aralık'ta benzin ve motorine tarihi ÖTV zammı geliyor! Cüzdanlar eriyor 💸",
+        "veri_ihtiyaci": "Kasım 2026 sonu güncel akaryakıt litre fiyatları ve 1 Aralık'taki zamlı tahmini satış fiyatları.",
+        "guncellik": 10,
+        "son_dakika": true
+      },
+      {
+        "konu": "2027 IMEI Kayıt Ücreti ve Yeniden Değerleme Oranı",
+        "neden_simdi": "Resmi Gazete'de yayımlanan Vergi Usul Kanunu Tebliği ile 2027 yeniden değerleme oranı %27,83 oldu; IMEI ücreti 69.358 TL'ye çıkıyor.",
+        "kanit": "Haber 7 / Haberler.com (28-29 Kasım 2026)",
+        "hook": "Yurt dışı telefon kayıt ücreti 70 bin liraya dayanıyor! 📊",
+        "veri_ihtiyaci": "Mevcut IMEI kayıt ücreti (54.258 TL) ile 2027 başından itibaren geçerli olacak yeni tutar (69.358 TL).",
+        "guncellik": 10,
+        "son_dakika": true
+      },
+      {
+        "konu": "Yeni Fiat Grizzly ve Fastback Lansman Fiyatları",
+        "neden_simdi": "Fiat'ın Türkiye'de yeni satışa sunduğu Grizzly ve Fastback modellerinin lansman fiyatları açıklandı.",
+        "kanit": "ShiftDelete / Mynet Finans (24-28 Kasım 2026)",
+        "hook": "Egea'nın yerini alan yeni Fiat modelleri kaç TL'den satılıyor? 💸",
+        "veri_ihtiyaci": "Fastback (1.499.000 TL) ve Grizzly (1.599.000 TL) başlangıç fiyatları ve donanım paketleri maliyeti.",
+        "guncellik": 9,
+        "son_dakika": false
+      },
+      {
+        "konu": "2027 Pasaport ve Harç Ücretleri",
+        "neden_simdi": "%27,83'lük yeniden değerleme oranıyla birlikte pasaport ve trafik harçlarına yapılacak zamlar netleşti.",
+        "kanit": "Haberler.com (29 Kasım 2026)",
+        "hook": "10 yıllık pasaport harcı yeni yılda kaç TL oluyor? 📊",
+        "veri_ihtiyaci": "2026 pasaport harçları ve 2027 yılında uygulanacak 10 yıllık pasaport harcı (17.142 TL).",
+        "guncellik": 9,
+        "son_dakika": false
+      },
+      {
+        "konu": "Abonelik ve Kamu Borçlarında Gecikme Zammı Oranı",
+        "neden_simdi": "Resmi Gazete kararıyla elektrik, su, doğal gaz gibi tüketici aboneliklerinde aylık gecikme zammı üst sınırı %3,2'ye indirildi.",
+        "kanit": "PwC Türkiye / Hukuk Bültenleri (27-28 Kasım 2026)",
+        "hook": "Elektrik ve su faturalarını geciktirmenin aylık maliyeti artık yüzde kaç? 💸",
+        "veri_ihtiyaci": "Eski gecikme zammı oranı (%3,7) ile yeni güncellenen oran (%3,2) karşılaştırması.",
+        "guncellik": 8,
+        "son_dakika": true
+      },
+      {
+        "konu": "Kamu Borçlarında Tecil Faizi İndirimi",
+        "neden_simdi": "Tahsilat Genel Tebliği ile kamu alacaklarına uygulanan yıllık tecil faizi %39'dan %29'a düşürüldü.",
+        "kanit": "GZT Ekonomi (28 Kasım 2026)",
+        "hook": "Vergi ve SGK borçlarını taksitlendirmenin yeni maliyeti ne kadar oldu? 📊",
+        "veri_ihtiyaci": "Eski yıllık tecil faizi (%39) ve yeni tecil faizi (%29) oranları.",
+        "guncellik": 8,
+        "son_dakika": true
+      },
+      {
+        "konu": "Samsun Su Fiyatlarına Zam",
+        "neden_simdi": "Samsun'da su tarifelerine yeni zamlar yansıtıldı ve tüketici fiyat listesi güncellendi.",
+        "kanit": "Samsun Halk Gazetesi (27 Kasım 2026)",
+        "hook": "Samsun'da suya gelen zam faturaları nasıl etkileyecek? 💸",
+        "veri_ihtiyaci": "Samsun su tarifesi eski ve yeni metreküp fiyatları.",
+        "guncellik": 7,
+        "son_dakika": false
+      },
+      {
+        "konu": "Güncel Döviz Kurları ile İthal Ürün Maliyeti",
+        "neden_simdi": "Dolar 50,78 TL, Euro 55,75 TL seviyelerinde seyrediyor; ithal teknoloji maliyetleri güncelleniyor.",
+        "kanit": "Bloomberg HT / Ekonomist (29 Kasım 2026)",
+        "hook": "Dolar 50 TL'yi aşmışken teknoloji alışverişinin gerçek maliyeti nedir? 📊",
+        "veri_ihtiyaci": "Kasım 2026 sonu itibarıyla USD/TRY (50,78) ve EUR/TRY (55,75) serbest piyasa kurları.",
+        "guncellik": 7,
+        "son_dakika": false
+      }
+    ],
+    "ozet": "29 Kasım 2026 itibarıyla Türkiye gündemini akaryakıta 1 Aralık'ta gelmesi beklenen ÖTV zammı, 2027 yeniden değerleme oranlarıyla artacak IMEI ve pasaport harçları, yeni araç lansman fiyatları ve abonelik gecikme zamları şekillendiriyor. Enflasyon ve güncel maliyetler cebe giden yolu net rakamlarla hesaplamayı zorunlu kılıyor."
+  },
+  "google_trends": [
+    {
+      "arama": "rockets - 76ers",
+      "hacim": "1000+",
+      "haberler": [
+        "Source: Sixers' Joel Embiid, LeBron James, Jaylen Brown all out against Rockets",
+        "Licensable video: The Toyota Center in Houston is ready for the NBA matchup between the Rockets and the 76ers"
+      ]
+    },
+    {
+      "arama": "ankara elektrik kesintisi",
+      "hacim": "200+",
+      "haberler": [
+        "Ankara’da 29 Kasım 2026 bugün Elektrik Kesintisi! İşte Etkilenecek İlçeler",
+        "Ankara’da elektrik kesintisi alarmı: 18 ilçede saatlerce elektrik olmayacak"
+      ]
+    },
+    {
+      "arama": "osmaniye hava durumu",
+      "hacim": "200+",
+      "haberler": [
+        "Osmaniye'de Yeni Haftada Sağanak Yağmur Etkili Olacak",
+        "Osmaniye'de Bugün Hava Nasıl Olacak? 28 Kasım 2026"
+      ]
+    },
+    {
+      "arama": "iptv",
+      "hacim": "200+",
+      "haberler": [
+        "Best IPTV Service in 2026: IPTVFOLLOW Review, Live TV, Sports & 4K Streaming",
+        "How has streaming changed when and where people watch television programs and films?"
+      ]
+    },
+    {
+      "arama": "edirne hava durumu",
+      "hacim": "200+",
+      "haberler": [
+        "Kış yüzünü gösterecek: Balkanlar üzerinden geliyor, tarih verildi | Uyarılar peş peşe yapıldı! İstanbul için alarm: Rüzgar fırtınaya dönüşecek",
+        "Marmara'da Beklenen Kuvvetli Yağışlara Dikkat!"
+      ]
+    },
+    {
+      "arama": "29 kasım ne günü",
+      "hacim": "200+",
+      "haberler": [
+        "İSKİ SU KESİNTİSİ 26 KASIM | İstanbul'da sular ne zaman gelecek? İstanbul su kesintisi 26 Kasım Perşembe",
+        "İSKİ su kesintisi olan ilçeler hangileri? 26 Kasım İstanbul'da sular ne zaman gelecek?"
+      ]
+    },
+    {
+      "arama": "la liga",
+      "hacim": "10000+",
+      "haberler": [
+        "Real Madrid suffer shocking 2-1 home defeat against Deportivo Alaves",
+        "Real Madrid 1-2 Alavés: Jude Bellingham sent off as hosts 10-match winning run brought to end"
+      ]
+    },
+    {
+      "arama": "fransa 1. ligi",
+      "hacim": "200+",
+      "haberler": [
+        "PSG doludizgin ilerliyor",
+        "PSG-Lorient maçının oyuncu puanları: Ousmane Dembele ve Senny Mayulu attı, Lorient geç penaltıyı kaçırdı"
+      ]
+    },
+    {
+      "arama": "omonia",
+      "hacim": "500+",
+      "haberler": [
+        "Luciano Spalletti, Omonia karşısındaki dört gollü Avrupa Ligi geri dönüşünde Andrea Cambiaso'nun rolünü övdü",
+        "Juventus geriye düştüğü maçı dört golle kazandı"
+      ]
+    },
+    {
+      "arama": "servette",
+      "hacim": "100+",
+      "haberler": [
+        "Ambri-Piotta Wins Again on the Road at Servette",
+        "Colón vs Tristán Suárez - Primera Nacional"
+      ]
+    }
+  ],
+  "kaynaklar": [
+    {
+      "tur": "haber",
+      "baslik": "Samsun Halk Gazetesi on Facebook: \"#Samsun'un suyuna zam geldi: İşte yeni fiyat listesi... https://www.hedefhalk.com/samsunda-suya-zam-…\"",
+      "url": "https://www.facebook.com/SamsunHedefHalkGazetesi/posts/samsunun-suyuna-zam-geldi-i%C5%9Fte-yeni-fiyat-listesihttpswwwhedefhalkcomsamsunda-su/1576069977876008",
+      "ozet": "Samsun Halk Gazetesi on Facebook: \"#Samsun'un suyuna zam geldi: İşte yeni fiyat listesi... \nSamsun'un suyuna zam geldi: İşte yeni fiyat listesi...\n\n[Image: May be an image of text]\nAuthor: Samsun Halk Gazetesi\nPosted: 2026-11-27T15:22:09+00:00\nShared link: \nLinks: , \nReactions: 7\nComment count: 10\nShares: 0\nPrivacy: Public\nComments\nMetin Aydin: Niye ki suyu nerden getiriyorlarmış yurt dışından alıyorlar suyu galiba allahım suyuna bari zam yapmayın\nArslan Arslan: Dünya da örneği varmı şu faturanı"
+    },
+    {
+      "tur": "haber",
+      "baslik": "AKARYAKITA ZAM YOLDA | Benzin ve motorine (mazota) zam ya da indirim gelecek mi, ne kadar gelecek? ÖTV zammı geldi mi? İşte İstanbul, Ankara, İzmir ve şehir şehir akaryakıt fiyatları 29 Kasım 2026! - Bigpara Ekonomi Haberleri",
+      "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/galeri-akaryakita-zam-yolda-benzin-ve-motorine-mazota-zam-ya-da-indirim-gelecek-mi-ne-kadar-gelecek-otv-zammi-geldi-mi-iste_ID102296271",
+      "ozet": "Bildirimler\nEn Çok Arananlar\nHABER MERKEZİ\nAkaryakıt fiyatları 2 Kasım 2026 Pazar günü ekonominin ana gündem maddelerinden oldu. Türkiye'de milyonlarca araç sahibinin bütçesini doğrudan etkileyen akaryakıt fiyatları, küresel piyasalardaki gelişmelerin yanı sıra yurt içindeki vergi politikalarıyla da yeniden şekilleniyor. Eşel mobil sisteminin sona ermesinin ardından 1 Aralık'tan itibaren akaryakıt fiyatlarına ÖTV zammı yapılacak. Bu kapsamda benzin ve motorin fiyatları kaç TL olacak? sorusu da s"
+    },
+    {
+      "tur": "haber",
+      "baslik": "Benzin ve motorine zam var mı, mazot ve benzin ne kadar olacak? 28 Kasım 2026 İstanbul, İzmir, Ankara güncel akaryakıt fiyatları - Güncel Haberler - Habertürk",
+      "url": "https://www.haberturk.com/bilgi/foto/benzin-ve-motorine-cifte-zam-geliyor-1-aralik-ta-tabelalar-degisiyor-benzin-ve-motorin-ne-kadar-olacak-3930695",
+      "ozet": "Benzin ve motorine çifte zam geliyor, 1 Aralık'ta tabelalar değişiyor: Benzin ve mazota ne kadar zam gelecek?\nAkaryakıt fiyatlarında araç sahiplerini yakından ilgilendiren yeni bir zam beklentisi gündeme geldi. Sektör kaynaklarından edinilen bilgilere göre 1 Aralık 2026 tarihinde benzin ve motorine ÖTV artışı yapılması bekleniyor. Beklenen düzenlemeyle benzinin litre fiyatına 4 lira 15 kuruş, motorinin litre fiyatına ise 3 lira 60 kuruş zam yansıması öngörülüyor. Peki, 1 Aralık'ta benzin ve moto"
+    },
+    {
+      "tur": "haber",
+      "baslik": "Akaryakıta tarihi zam geliyor! - Sözcü",
+      "url": "https://www.sozcu.com.tr/akaryakita-tarihi-zam-geliyor-p384924",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, TBMM Plan ve Bütçe Komisyonu’nda bakanlığının 2027 yılı bütçesine ilişkin konuşmasında, yeni yılda elektrik ve doğal gaz tarifelerinde izlenecek politikaya ilişkin önemli mesajlar verdi.\nBayraktar, 2025 yılında tüm vatandaşlara 655 milyar lira elektrik ve doğal gaz desteği sağladıklarını belirterek, “2026 yılında bu tutarın 1 trilyon lirayı aşmasını öngörüyoruz. Halihazırda meskenlerde kullanılan elektriğin yaklaşık yüzde 55’i, doğal gazın yü"
+    },
+    {
+      "tur": "haber",
+      "baslik": "Teknoloji Notları on Facebook: \"YENİ FIAT GRIZZLY VE FASTBACK’İN LANSMAN FİYATLARI AÇIKLANDI! Fiat’ın yeni modelleri Grizzly ve Fast…\"",
+      "url": "https://www.facebook.com/domumedya/posts/yeni-fiat-grizzly-ve-fastbackin-lansman-fiyatlari-a%C3%A7iklandifiat%C4%B1n-yeni-modelleri/1460605069619567",
+      "ozet": "Teknoloji Notları on Facebook: \"YENİ FIAT GRIZZLY VE FASTBACK’İN LANSMAN FİYATLARI AÇIKLANDI! Fiat’ın yeni modelleri Grizzly ve Fast…\"\nYENİ FIAT GRIZZLY VE FASTBACK’İN LANSMAN FİYATLARI AÇIKLANDI!\nFiat’ın yeni modelleri Grizzly ve Fastback, farklı motor ve donanım seçenekleriyle geliyor. İşte lansmana özel fiyat listesi:\nFIAT GRIZZLY\n1.2 Turbo MT – 100 HP\n Icon: 1.599.000 TL (Liste: 1.799.000 TL)\n La Prima: 1.699.000 TL (Liste: 1.899.000 TL)\n1.2 MHEV – 145 HP eDCT\n Icon: 1.899.000 TL (Liste: 2.0"
+    },
+    {
+      "tur": "haber",
+      "baslik": "Fiat Grizzly ve Fastback Türkiye fiyatları açıklandı!: İşte lansmana özel fiyat listesi - Ensonhaber",
+      "url": "https://www.ensonhaber.com/fiat-grizzly-ve-fastback-turkiye-fiyatlari-aciklandi-iste-lansmana-ozel-fiyat-listesi-h1585154",
+      "ozet": "Fiat Grizzly ve Fastback Türkiye fiyatları açıklandı!: İşte lansmana özel fiyat listesi\nFiat'ın Türkiye'de merakla beklenen yeni modelleri Grizzly ve Fastback, 1 milyon 499 bin TL'den başlayan lansmana özel fiyatlarla satışa sunuldu.\nFiat Grizzly ve Fastback Türkiye fiyatları açıklandı!: İşte lansmana özel fiyat listesi\nFiat, yeni Grizzly ve Fastback modellerinin Türkiye fiyatlarını 23 Kasım'da resmen duyurdu. Lansmana özel fiyatlar Fastback için 1 milyon 499 bin TL'den, Grizzly için ise 1 milyo"
+    },
+    {
+      "tur": "haber",
+      "baslik": "Fiat Grizzly ve Fastback Türkiye yolunda! Lansman fiyatları açıklandı - Finans haberlerinin doğru adresi - Mynet Finans Haber",
+      "url": "https://finans.mynet.com/haber/detay/otomotiv/fiat-grizzly-ve-fastback-turkiye-yolunda-lansman-fiyatlari-aciklandi/584968",
+      "ozet": "Fiat Grizzly ve Fastback modelleri Türkiye'de satışa sunulmaya hazırlanırken merakla beklenen fiyat ve teknik detaylar da netleşti. Her iki model için lansmana özel satış fiyatları açıklanırken benzinli, hafif hibrit ve elektrikli motor seçeneklerine ilişkin bilgiler de paylaşıldı.\nFiat'ın yeni modelleri Grizzly ve Fastback, ilk etapta 1.2 litrelik turbo benzinli ve 48V hafif hibrit motor alternatifleriyle kullanıcıların karşısına çıkacak. Tamamen elektrikli versiyonların ise 2027 yılının ikinci"
+    },
+    {
+      "tur": "haber",
+      "baslik": "Fiat Grizzly ve Fastback Türkiye Fiyatı: Tüm Versiyonlar",
+      "url": "https://shiftdelete.net/fiat-grizzly-fastback-turkiye-fiyati",
+      "ozet": "Fiat Grizzly ve Fastback'in fiyatı belli oldu\nFiat Grizzly ve Fastback'in Türkiye fiyatları açıklandı. Fastback lansmana özel 1 milyon 499 bin TL'den, Grizzly 1 milyon 599 bin TL'den başlıyor.\nMavi Fiat Grizzly ve turuncu Fiat Fastback bir meydanda\nBu haberin özeti\nFiat Fastback lansmana özel 1 milyon 499 bin TL'den başlıyor.\nFiat Grizzly'nin lansman fiyatı 1 milyon 599 bin TL'den başlıyor.\nİki modelin 24 Kasım'dan itibaren bayilerde olması bekleniyor.\nEgea'nın yerini alacak yeni Fiat modelleri "
+    },
+    {
+      "tur": "haber",
+      "baslik": "2027 vergi ve harç tarifesi güncellendi: İşte kalem kalem yeni rakamlar - Haber 7 EKONOMİ",
+      "url": "https://m.haber7.com/ekonomi/haber/3679458-2027-vergi-ve-harc-tarifesi-guncellendi-iste-kalem-kalem-yeni-rakamlar",
+      "ozet": "2027 vergi ve harç tarifesi güncellendi: İşte kalem kalem yeni rakamlar\nResmi Gazete'de yayımlanan Vergi Usul Kanunu Genel Tebliği ile 2027 yeniden değerleme oranı yüzde 27,83 olarak kesinleşti. Yeni yılda 10 yıllık pasaport harcı 17 bin 142 TL'ye, IMEI kayıt ücreti ise 69 bin 358 TL'ye çıkıyor.\nBizi Takip Edin 2027 vergi ve harç tarifesi güncellendi: İşte kalem kalem yeni rakamlar\nHazine ve Maliye Bakanlığı tarafından hazırlanan Vergi Usul Kanunu Genel Tebliği, Resmi Gazete'de yayımlanarak yürü"
+    },
+    {
+      "tur": "haber",
+      "baslik": "Yeniden değerleme oranı belli oldu! Vergi, harç ve cezalara zam geliyor - Haberler",
+      "url": "https://www.haberler.com/haberler/yeniden-degerleme-orani-belli-oldu-vergi-harc-ve-20455630-haberi",
+      "ozet": "Yeniden değerleme oranı belli oldu! Vergi, harç ve cezalara zam geliyor\nGoogle algoritmasına bırakmayın, okuyacağınız haberi siz seçin!\nTıkla ve ekle\nYeniden değerleme oranı belli oldu! Vergi, harç ve cezalara zam geliyor\n42 yorum · Sen de yaz\n2027 yılında uygulanacak yeniden değerleme oranı yüzde 27,83 olarak Resmi Gazete'de yayımlandı. Oranın aynen uygulanması halinde 1 Ocak'tan itibaren vergi, harç ve cezalar artacak. 10 yıllık pasaport harcı 17 bin 142 liraya, IMEI kayıt ücreti 69 bin 358 li"
+    },
+    {
+      "tur": "haber",
+      "baslik": "Resmi Gazete'de yayımlandı: Vergi ve SGK borçlarında yeni dönem | Türkiye Ekonomisi Haberleri",
+      "url": "https://www.gzt.com/ekonomi/resmi-gazetede-yayimlandi-vergi-ve-sgk-borclarinda-yeni-donem-4283916",
+      "ozet": "Hazine ve Maliye Bakanlığı Gelir İdaresi Başkanlığı tarafından hazırlanan Tahsilat Genel Tebliği, 28 Kasım 2026 tarihli Resmi Gazete'de yayımlandı.\nKamu borçlarının taksitlendirilmesinde uygulanan faiz oranlarının düşürülmesiyle birlikte borçluların ödeme maliyetlerinin azaltılması hedefleniyor.\nTecil faizi yüzde 29'a düşürüldü\nDüzenleme kapsamında kamu alacaklarına uygulanan yıllık tecil faizi yüzde 39'dan yüzde 29'a indirildi. Böylece borçlarını taksitlendirerek ödemek isteyen mükellefler için"
+    },
+    {
+      "tur": "haber",
+      "baslik": "Yeni Gecikme Zammı, Gecikme Faizi, Pişmanlık Zammı ve Tecil Faizi Oranı - PwC Türkiye",
+      "url": "https://www.pwc.com.tr/tr/hizmetlerimiz/vergi/bultenler/2026/yeni-gecikme-zammi-gecikme-faizi-pismanlik-zammi-ve-tecil-faizi-orani.html",
+      "ozet": "Vergi Bülteni 2026/56\n27 Kasım 2026 tarihli Resmî Gazetede yayımlanan;\n27.11.2026 tarihli Resmî Gazetede yayımlanan 26.11.2026 tarih ve 12028 sayılı Cumhurbaşkanı kararıyla, 6183 sayılı Kanun’un 51. maddesinde yer alan gecikme zammı oranı her ay için ayrı ayrı uygulanmak üzere %3,2 olarak yeniden belirlenmiştir. Böylece 13.11.2025 tarihinden beri yürürlükte olan aylık %3,7 gecikme zammı oranı, %3,2’ye inmiş olmaktadır.\nKarar 27.11.2026 tarihinde yürürlüğe girmiştir.\nGecikme zammı uygulamasıyla i"
+    },
+    {
+      "tur": "haber",
+      "baslik": "Abonelik Gecikme Zammı Üst Sınırı %3,2 (2026) - Bakırcı & Keskin Hukuk Bürosu",
+      "url": "https://halilbakirci.av.tr/abonelik-faturasi-gecikme-zammi-en-fazla-ne-kadar-yuzde-3-7-2026",
+      "ozet": "Elektrik, su, doğal gaz ve elektronik haberleşme tüketici aboneliklerinde gecikme zammı üst sınırı 27 Kasım 2026'dan itibaren aylık %3,2. Yönetmelik m.12/1."
+    },
+    {
+      "tur": "haber",
+      "baslik": "Telefon alacaklara kötü haber! IMEI kayıt ücretine okkalı zam geliyor - Haberler",
+      "url": "https://www.haberler.com/haberler/yurt-disindan-telefon-getirecekleri-uzecek-rakam-20455652-haberi",
+      "ozet": "Telefon alacaklara kötü haber! IMEI kayıt ücretine okkalı zam geliyor\nGoogle algoritmasına bırakmayın, okuyacağınız haberi siz seçin!\nTıkla ve ekle\nTelefon alacaklara kötü haber! IMEI kayıt ücretine okkalı zam geliyor\n26 yorum · Sen de yaz\n2027 yılında yurt dışından getirilen cep telefonlarının Türkiye'de kullanılabilmesi için ödenen IMEI kayıt ücretinin 54 bin 258 liradan 69 bin 358 liraya yükselmesi bekleniyor. Yaklaşık 15 bin 100 liralık artışla kayıt ücreti 70 bin liraya yaklaşacak. Yeni tel"
+    },
+    {
+      "tur": "haber",
+      "baslik": "New York, Araçlardaki Bazı Abonelik Ücretlerini Yasaklıyor",
+      "url": "https://techolay.net/sosyal/konu/new-york-araclardaki-bazi-abonelik-ucretlerini-yasakliyor.228184/latest",
+      "ozet": "Vali Kathy Hochul'un 23 Kasım 2026'da imzaladığı yasa, üreticilerin ve bayilerin belirli araç özellikleri için düzenli ödeme istemesini yasaklıyor. Düzenleme 27"
+    },
+    {
+      "tur": "haber",
+      "baslik": "Güncel Döviz Kurları - Bugün Serbest Piyasa Döviz Kuru Verileri, Anlık ve Canlı Döviz Alış Satış Fiyatları (Grafik)",
+      "url": "https://www.bloomberght.com/doviz",
+      "ozet": "Döviz\nDöviz Kurları\nDÖVİZSON%\nUSD/TRY\nDOLAR\n50,7572\n0,06\nEUR/TRY\nEURO\n55,5743\n0,43\nGBP/TRY\nSTERLİN\n66,5435\n0,05\nCHF/TRY\nİSVİÇRE FRANGI\n60,7710\n0,21\nJPY/TRY\n100 JAPON YENİ\n31,8518\n0,16\nSAR/TRY\nSUUDİ ARABİSTAN RİYALİ\n13,5480\n0,08\nNOK/TRY\nNORVEÇ KRONU\n5,1839\n0,46\nDKK/TRY\nDANİMARKA KRONU\n7,4362\n0,30\nAUD/TRY\nAVUSTRALYA DOLARI\n33,7870\n0,21\nCAD/TRY\nKANADA DOLARI\n35,6369\n0,20\nSEK/TRY\nİSVEÇ KRONU\n4,9508\n0,53\nRUS RUBLESİ\nRUS RUBLESİ\n0,6197\n0,21\nÇİN YUANI\nÇİN YUANI\n7,6509\n0,15\nBAE DİRHEMİ\nBAE DİRHEMİ\n13,86"
+    },
+    {
+      "tur": "haber",
+      "baslik": "Piyasalar: Ekonomi, Kur ve Borsa Bilgileri",
+      "url": "https://www.denizbank.com/yatirim/piyasalar",
+      "ozet": "Piyasalar: Ekonomi, Kur ve Borsa Bilgileri\n\nMenüye Gitİçeriğe Git\n3\n   Faizsiz 100.000 TL’ye varan nakit fırsatı için hemen DenizBanklı olun!\n   Hoş geldin faizi ile birikimlerinize değer katın!\n   Kaptan Hesap ile birikimlerinizi gece değerlendirirken, gündüz ise özgürce kullanabilirsiniz.\nHakkımızdaYatırımcı İlişkileri\nMobilDenizŞube ve ATM BulÜrün ve Hizmet Ücretleri\nEN\nImage 1: Denizbank logo\nKendim İçinİşim İçin\nKendim İçinİşim İçin\n   HesaplarImage 2: Vadeli MevduatVadeli Mevduat Size özel"
+    },
+    {
+      "tur": "haber",
+      "baslik": "Güncel Serbest Piyasa Döviz Kurları - Canlı Döviz Fiyatları - Ekonomist",
+      "url": "https://www.ekonomist.com.tr/doviz",
+      "ozet": "Canlı Döviz Fiyatları, Finansal Veriler ve Döviz Haberleri\nCinsiYönAlışSatışDüşükYüksekDeğişimSaat\nUSD  \n\\\nAmerikan Doları  ▲50,783450,790250,657350,8035+0,24%15:48\nEUR  \n\\\nEuro  ▲55,733255,755555,660856,0468+0,03%15:48\nGBP  \n\\\nIngiliz Sterlini  ▲66,742766,752166,554766,9779+0,24%15:48\nAED  \n\\\nBae Dirhemi  ▲13,824513,833413,793813,8335+0,23%15:48\nAUD  \n\\\nAvustralya Doları  ▲33,862433,877133,608933,9361+0,76%15:48\nBGN  \n\\\nBulgar Levası  ▲28,704028,933728,818828,8188+0,01%15:48\nCAD  \n\\\nKanada Dola"
+    },
+    {
+      "tur": "reddit.com",
+      "baslik": "İlk evimizi alacağız ama kaygıdan kafam karman çorman oldu, bu ...",
+      "url": "https://www.reddit.com/r/Yatirim/comments/1y5iuga/ilk_evimizi_alaca%C4%9F%C4%B1z_ama_kayg%C4%B1dan_kafam_karman",
+      "ozet": "Türkiye'de reel anlamda evlerin fiyatı zaman zaman ucuzlasa da Türk Lirası bazında asla düşmez. Bizim de kazancımız maaşımız Türk Lirası"
+    },
+    {
+      "tur": "eksisozluk.com",
+      "baslik": "2026 ekonomik krizi - sayfa 255 - ekşi sözlük",
+      "url": "https://eksisozluk.com/2026-ekonomik-krizi--4749220?p=255",
+      "ozet": "2026 ekonomik krizi\ndünyanın en yüksek reel faizini ödemenize ve bunu vatandaşın sırtına yüklemenize rağmen merkez bankası rezervlerini eksiye düşürmeyi başardınız  \ndünya ekonomi literatürüne geçer\ntcmb sıkılaşmaya devam ediyor. mevduatta stopaj indirimi konuşuluyordu. rezerv erimesi son dönemin gündemi..  \n%36 olan haftalık fonlamayı kaldırdı merkez. faizi gecelik %39 a çekti.  \nayrıca bankalar için tl mevduatın cazibesini arttırdı.  \nfaiz indirimi bekleyenler epey bekleyecek gibi.\nbekir ağırd"
+    },
+    {
+      "tur": "youtube.com",
+      "baslik": "12 November 2026",
+      "url": "https://www.youtube.com/watch?v=M2SC64U-N9o",
+      "ozet": "12 November 2026\nChannel: Susan's vlog OFW KUWAIT\n8.71K subscribers\nDescription\nPosted: 2026-12-23"
+    },
+    {
+      "tur": "youtube.com",
+      "baslik": "November 22, 2026 - YouTube",
+      "url": "https://www.youtube.com/shorts/CjCoxb-Mra0",
+      "ozet": "November 22, 2026 Tap to unmute 2x Info Shopping If playback doesn't begin shortly, try restarting your device. Your browser can't play this video. Learn more • Share Include playlist An error occurred while retrieving sharing information. Please try again later. Watch later Share Copy link About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features © 2026 Google LLC"
+    },
+    {
+      "tur": "youtube.com",
+      "baslik": "21 novembre 2026 - YouTube",
+      "url": "https://www.youtube.com/shorts/jWeSA29vsjs",
+      "ozet": "21 novembre 2026 Tap to unmute 2x Info Shopping If playback doesn't begin shortly, try restarting your device. Your browser can't play this video. Learn more • Share Include playlist An error occurred while retrieving sharing information. Please try again later. Watch later Share Copy link About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features © 2026 Google LLC"
+    },
+    {
+      "tur": "youtube.com",
+      "baslik": "22 novembre 2026 - YouTube",
+      "url": "https://www.youtube.com/shorts/pGh4hg7je3o",
+      "ozet": "22 novembre 2026 Tap to unmute 2x Info Shopping If playback doesn't begin shortly, try restarting your device. Your browser can't play this video. Learn more • Share Include playlist An error occurred while retrieving sharing information. Please try again later. Watch later Share Copy link About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features © 2026 Google LLC"
+    }
+  ]
+}

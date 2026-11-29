@@ -1,0 +1,402 @@
+{
+  "id": "20261129-0547-9",
+  "olusturma": "2026-11-29T05:47:43.828239+03:00",
+  "fikir": {
+    "konu": "Akaryakıtta 1 Aralık ÖTV Zammı Beklentisi",
+    "aci": "Son dakika: Sektör kaynaklarına göre 1 Aralık 2026'da benzine 4,15 TL, motorine 3,60 TL ÖTV zammı yansıyacak.",
+    "format": "reel",
+    "veri_ihtiyaci": "Kasım 2026 sonu güncel akaryakıt litre fiyatları ve 1 Aralık'taki zamlı tahmini satış fiyatları.",
+    "hedef_duygu": "şaşkınlık",
+    "neden_simdi": "Sektör kaynaklarına göre 1 Aralık 2026'da benzine 4,15 TL, motorine 3,60 TL ÖTV zammı yansıyacak.",
+    "beklenen_etki": "paylaşma",
+    "hook_bankasi_index": -1,
+    "alt_seri": "SON DAKİKA",
+    "izleyici": "",
+    "puan": 95
+  },
+  "kontroller": [
+    {
+      "deneme": 1,
+      "format_grafik_denetimi": [],
+      "renk_dengesi": {
+        "baskin": 61.4,
+        "ikincil": 29.3,
+        "vurgu": 6.7,
+        "yazi": 2.6
+      },
+      "mudur": {
+        "puanlar": {
+          "hook_gucu": 22,
+          "deger": 18,
+          "rakam_dogrulugu": 19,
+          "akis_ve_tutma": 9,
+          "ozgunluk": 9,
+          "platform_metinleri": 5,
+          "gorsel_okunurluk": 9
+        },
+        "toplam": 91,
+        "karar": "ONAY",
+        "tutar_mi": "Akaryakıt zammı gibi kitlelerin cebini direkt yakan güncel konular, yüksek merak uyandırdığı için hızla paylaşılır ve yorum alır. Net rakamlar ve kaynak gösterimi izleyicide güven oluşturur, bu da etkileşimi tetikler.",
+        "rakam_hatalari": [],
+        "geri_bildirim": ""
+      },
+      "senkron_kontrolu": [],
+      "ses_denetimi": [],
+      "sanat_yonetmeni": {
+        "puan": 45,
+        "gecti": false,
+        "sorunlar": [
+          "Sahne 1: Alttaki yeşil 'HESAPLADIK.' yazısı şablon tasarım bütünlüğünü bozuyor, font ağırlığı dengesiz.",
+          "Sahne 2: Ekranın altındaki 'KURUŞ.' yazısı eksik/kopuk kalmış, anlamsız bir ifade oluşturuyor.",
+          "Sahne 4: '60 KURUŞ.' ibaresi bağlamdan kopuk ve eksik bırakılmış.",
+          "Sahne 6: Tablodaki benzin (145,10 TL) ve motorin (176,40 TL) rakamları, verilen maliyet tablosundaki hesaplamalarla (72,55 TL ve 88,20 TL) tamamen çelişiyor.",
+          "Sahne 7: Tablodaki çelişkili ve yanlış toplam rakamlar (145,10 TL ve 176,40 TL) bu sahnede de tekrar ediyor."
+        ],
+        "yazim_hatalari": [
+          "Tablo verileri ile görsellerdeki rakamsal uyuşmazlıklar ve eksik kelime bırakılan vurgu satırları ('KURUŞ.')"
+        ]
+      }
+    },
+    {
+      "deneme": 2,
+      "format_grafik_denetimi": [
+        "Sahne 2 (ekran): '40 TL' tablodaki hiçbir rakamla eşleşmiyor",
+        "Sahne 4 (ekran): '60 TL' tablodaki hiçbir rakamla eşleşmiyor",
+        "Sahne 5 (ekran): '60 TL' tablodaki hiçbir rakamla eşleşmiyor"
+      ]
+    },
+    {
+      "deneme": 3,
+      "format_grafik_denetimi": [
+        "Sahne 2 (ekran): '40 TL' tablodaki hiçbir rakamla eşleşmiyor",
+        "Sahne 2 (seslendirme): '40 TL' tablodaki hiçbir rakamla eşleşmiyor",
+        "Sahne 4 (ekran): '60 TL' tablodaki hiçbir rakamla eşleşmiyor",
+        "Sahne 4 (seslendirme): '60 TL' tablodaki hiçbir rakamla eşleşmiyor",
+        "Sahne 5 (ekran): '60 TL' tablodaki hiçbir rakamla eşleşmiyor",
+        "Sahne 5 (seslendirme): '60 TL' tablodaki hiçbir rakamla eşleşmiyor"
+      ]
+    },
+    {
+      "deneme": 4,
+      "format_grafik_denetimi": [
+        "Sahne 2 (ekran): '40 TL' tablodaki hiçbir rakamla eşleşmiyor",
+        "Sahne 2 (seslendirme): '40 TL' tablodaki hiçbir rakamla eşleşmiyor",
+        "Sahne 4 (ekran): '60 TL' tablodaki hiçbir rakamla eşleşmiyor",
+        "Sahne 4 (seslendirme): '60 TL' tablodaki hiçbir rakamla eşleşmiyor",
+        "Sahne 5 (ekran): '60 TL' tablodaki hiçbir rakamla eşleşmiyor",
+        "Sahne 5 (seslendirme): '60 TL' tablodaki hiçbir rakamla eşleşmiyor"
+      ]
+    }
+  ],
+  "veri": {
+    "baslik": "Akaryakıtta 1 Aralık ÖTV Zammı Beklentisi 💸📊",
+    "fiyat_tarihi": "Kasım 2026 sonu",
+    "hesap_donemi": "1 litre",
+    "secenekler": [
+      {
+        "ad": "Benzin (İstanbul)",
+        "kalemler": [
+          {
+            "kalem": "Kasım Sonu Fiyatı",
+            "tutar_tl": 68.4,
+            "aciklama": "İstanbul Avrupa yakası güncel pompa fiyatı",
+            "kaynak": "Cumhuriyet",
+            "tahmini": false
+          },
+          {
+            "kalem": "ÖTV Artışı",
+            "tutar_tl": 4.15,
+            "aciklama": "1 Aralık 2026 beklenen ÖTV zammı",
+            "kaynak": "CNN Türk",
+            "tahmini": false
+          },
+          {
+            "kalem": "Zamlı Tahmini Fiyat",
+            "tutar_tl": 72.55,
+            "aciklama": "Güncel fiyat ve ÖTV zammı toplamı",
+            "kaynak": "CNN Türk",
+            "tahmini": true
+          }
+        ],
+        "toplam_tl": 145.1
+      },
+      {
+        "ad": "Motorin (İstanbul)",
+        "kalemler": [
+          {
+            "kalem": "Kasım Sonu Fiyatı",
+            "tutar_tl": 84.6,
+            "aciklama": "İstanbul Avrupa yakası güncel pompa fiyatı",
+            "kaynak": "Cumhuriyet",
+            "tahmini": false
+          },
+          {
+            "kalem": "ÖTV Artışı",
+            "tutar_tl": 3.6,
+            "aciklama": "1 Aralık 2026 beklenen ÖTV zammı",
+            "kaynak": "CNN Türk",
+            "tahmini": false
+          },
+          {
+            "kalem": "Zamlı Tahmini Fiyat",
+            "tutar_tl": 88.2,
+            "aciklama": "Güncel fiyat ve ÖTV zammı toplamı",
+            "kaynak": "CNN Türk",
+            "tahmini": true
+          }
+        ],
+        "toplam_tl": 176.4
+      }
+    ],
+    "varsayimlar": [
+      "Hesaplamalar İstanbul Avrupa yakası Kasım 2026 sonu güncel pompa fiyatları baz alınarak yapılmıştır.",
+      "1 Aralık 2026 ÖTV artış beklentileri sektörel haber kaynaklarına dayandırılmıştır."
+    ],
+    "kaynaklar": [
+      "Cumhuriyet: https://www.cumhuriyet.com.tr/ekonomi/motorine-indirim-geld-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-2559520",
+      "Dünya Gazetesi: https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-28-kasim-2026-haberi-849150",
+      "CNN Türk: https://www.cnnturk.com/ekonomi/galeri/benzin-ve-motorine-dev-zam-yolda-benzine-motorine-indirim-ya-da-zam-var-mi-tabelalar-1-aralikta-degisiyor-3499027"
+    ],
+    "sonuc": "1 Aralık 2026 itibarıyla pompaya yansıyacak ÖTV artışlarıyla birlikte benzin 72,55 TL'ye, motorin ise 88,20 TL'ye yükselecek.",
+    "guven": "yuksek"
+  },
+  "kaynak_dogrulama": {
+    "kaynak_dogrulama": {
+      "kalemler": [
+        {
+          "secenek": "Benzin (İstanbul)",
+          "kalem": "Kasım Sonu Fiyatı",
+          "durum": "kaynakta_var",
+          "alinti": "İstanbul (Avrupa Yakası) Benzin litre fiyatı: 68.40 TL",
+          "aciklama": "Kaynak metinde İstanbul Avrupa yakası benzin fiyatı 68.40 TL olarak birebir geçmektedir."
+        },
+        {
+          "secenek": "Benzin (İstanbul)",
+          "kalem": "ÖTV Artışı",
+          "durum": "kaynakta_var",
+          "alinti": "Beklenen düzenlemeyle benzinin litre fiyatına 4 lira 15 kuruş, motorinin litre fiyatına ise 3 lira 60 kuruş zam yansıması öngörülüyor.",
+          "aciklama": "Kaynak metinde benzine beklenen ÖTV artışı 4.15 TL olarak geçmektedir."
+        },
+        {
+          "secenek": "Benzin (İstanbul)",
+          "kalem": "Zamlı Tahmini Fiyat",
+          "durum": "tahmini_isaretli",
+          "alinti": "68.40 + 4.15 = 72.55",
+          "aciklama": "Kalem tahmini olarak işaretlenmiştir, güncel fiyat ve ÖTV zammının toplamı formülüyle 72.55 TL sonucunu vermektedir."
+        },
+        {
+          "secenek": "Motorin (İstanbul)",
+          "kalem": "Kasım Sonu Fiyatı",
+          "durum": "kaynakta_var",
+          "alinti": "İstanbul (Avrupa Yakası) Motorin litre fiyatı: 84.60 TL",
+          "aciklama": "Kaynak metinde İstanbul Avrupa yakası motorin fiyatı 84.60 TL olarak birebir geçmektedir."
+        },
+        {
+          "secenek": "Motorin (İstanbul)",
+          "kalem": "ÖTV Artışı",
+          "durum": "kaynakta_var",
+          "alinti": "motorinin litre fiyatına ise 3 lira 60 kuruş zam yansıması öngörülüyor.",
+          "aciklama": "Kaynak metinde motorine beklenen ÖTV artışı 3.60 TL olarak geçmektedir."
+        },
+        {
+          "secenek": "Motorin (İstanbul)",
+          "kalem": "Zamlı Tahmini Fiyat",
+          "durum": "tahmini_isaretli",
+          "alinti": "84.60 + 3.60 = 88.20",
+          "aciklama": "Kalem tahmini olarak işaretlenmiştir, güncel fiyat ve ÖTV zammının toplamı formülüyle 88.20 TL sonucunu vermektedir."
+        }
+      ],
+      "tarih_guncel_mi": true,
+      "ozet": "Tablodaki tüm fiyat, ÖTV artışı ve tahmini zamlı fiyat kalemleri Kasım 2026 sonu kaynak metinleriyle ve yapılan hesaplamalarla birebir uyumludur."
+    },
+    "sorunlar": []
+  },
+  "hook_secenekleri": {
+    "hooklar": [
+      {
+        "metin": "1 Aralık'ta benzinin litresi 72.55 TL oluyor, hazır mısın? 💸",
+        "teknik": "şaşırtıcı toplam rakam",
+        "puan": 95,
+        "gerekce": "Kasım 2026 sonu fiyatı ve tahmini zamlı rakamı net vererek doğrudan şaşırtır."
+      },
+      {
+        "metin": "1 Aralık ÖTV zammıyla pompada seni ne bekliyor? 📊",
+        "teknik": "gizli maliyet",
+        "puan": 85,
+        "gerekce": "Beklenen zam oranlarının cebe yansıyacak maliyetine dikkat çeker."
+      },
+      {
+        "metin": "Benzin 72.55 TL mi, motorin 88.20 TL mi? 1 Aralık farkı 💸",
+        "teknik": "A mı B mi ikilemi",
+        "puan": 88,
+        "gerekce": "İki yakıt türünün zamlı tahmini fiyatlarını karşılaştırarak merak uyandırır."
+      },
+      {
+        "metin": "Yakıt zammı bütçeni nasıl etkileyecek? 1 Aralık'ı bekle 📊",
+        "teknik": "yaygın inanışa karşı çıkmak",
+        "puan": 80,
+        "gerekce": "Zammın etkisini bireysel bütçe üzerinden sorgulatır."
+      },
+      {
+        "metin": "1 Aralık'ta benzine 4.15 TL ÖTV zammı cebini nasıl vurdu? 💸",
+        "teknik": "doğrudan soru",
+        "puan": 92,
+        "gerekce": "Gerçek ve güncel rakamla doğrudan soru sorarak durdurma gücü sağlar."
+      },
+      {
+        "metin": "Maaşımla 1 depo benzini kaç litre alabiliyorum? 📊",
+        "teknik": "kişisel hesap",
+        "puan": 82,
+        "gerekce": "İzleyicinin kendi alım gücüyle bağı kurmasını sağlar."
+      },
+      {
+        "metin": "1 Aralık 2026 akaryakıt zammı: 2 kalemde yeni maliyet tablosu 💸",
+        "teknik": "liste vaadi",
+        "puan": 86,
+        "gerekce": "Benzin ve motorin kalemlerini liste vadisiyle sunar."
+      },
+      {
+        "metin": "1 Aralık'a son günler: Benzin 72.55 TL olmadan depoyu fulle 📊",
+        "teknik": "zaman baskısı / zam gündemi",
+        "puan": 96,
+        "gerekce": "Aciliyet hissi yaratarak izleyicinin videoda kalmasını sağlar."
+      }
+    ],
+    "secilen_index": 0
+  },
+  "seri_no": 11,
+  "taslak": {
+    "hook": "1 Aralık'ta benzinin litresi 72.55 TL oluyor, hazır mısın?",
+    "slaytlar": [
+      {
+        "tur": "metin",
+        "baslik": "SON DAKİKA",
+        "metin": "Bunun gerçek maliyetini hesapladık.",
+        "seslendirme": "Bunun gerçek maliyetini hesapladık.",
+        "gorsel": "",
+        "efekt": "",
+        "ton": "",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "metin",
+        "baslik": "Kasım Sonu",
+        "metin": "İstanbul'da benzin 68.40 TL",
+        "seslendirme": "Kasım sonu İstanbul'da benzin 68.40 TL.",
+        "gorsel": "",
+        "efekt": "",
+        "ton": "",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "metin",
+        "baslik": "ÖTV Artışı",
+        "metin": "4.15 TL beklenen ÖTV zammı",
+        "seslendirme": "1 Aralık'ta litreye 4.15 TL ÖTV zammı bekleniyor.",
+        "gorsel": "",
+        "efekt": "",
+        "ton": "",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "metin",
+        "baslik": "Motorin Fiyatı",
+        "metin": "Kasım sonu motorin 84.60 TL",
+        "seslendirme": "Motorinin Kasım sonu fiyatı ise 84.60 TL.",
+        "gorsel": "",
+        "efekt": "",
+        "ton": "",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "metin",
+        "baslik": "Motorin ÖTV",
+        "metin": "3.60 TL motorin ÖTV zammı",
+        "seslendirme": "Motorine de 3.60 TL zam yansıyacak.",
+        "gorsel": "",
+        "efekt": "",
+        "ton": "",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "grafik",
+        "baslik": "Akaryakıtta Aralık Beklentisi",
+        "metin": "Kasım 2026 sonu ve zamlı tahminler",
+        "seslendirme": "Tablo ortada, pompalar yeniden değişiyor.",
+        "gorsel": "",
+        "efekt": "",
+        "ton": "",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "reveal",
+        "baslik": "GERÇEK MALİYET",
+        "metin": "yani asgari ücretle yaklaşık 1 saat çalışma",
+        "seslendirme": "Yani asgari ücretle yaklaşık 1 saat çalışma.",
+        "gorsel": "",
+        "efekt": "",
+        "ton": "",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "metin",
+        "baslik": "Tasarruf İpucu",
+        "metin": "Deponuzu zam gelmeden doldurmayı planlayın",
+        "seslendirme": "Zammı bekleyip acele etmeyin, bütçenizi önceden planlayın.",
+        "gorsel": "",
+        "efekt": "",
+        "ton": "",
+        "etiket": "",
+        "sure": 0.0
+      },
+      {
+        "tur": "sonuc",
+        "baslik": "Bu zam bütçenizi nasıl etkileyecek?",
+        "metin": "Kaydetmeyi unutma!",
+        "seslendirme": "Bu tabloyu kaydet, lazım olacak. Bu zam bütçenizi nasıl etkileyecek? Hangisini hesaplayalım? Yorumlara yaz, seçtiğini biz hesaplayalım.",
+        "gorsel": "",
+        "efekt": "",
+        "ton": "",
+        "etiket": "",
+        "sure": 0.0
+      }
+    ],
+    "caption": "1 Aralık 2026 ÖTV zammıyla akaryakıt fiyatları değişiyor. Benzinin litresi 72.55 TL, motorin ise 88.20 TL oluyor. Bu zam bütçenizi nasıl etkileyecek?\n\nKaynaklar: Cumhuriyet, Dünya Gazetesi, CNN Türk (Kasım 2026 sonu fiyatları)\nFiyat tarihi: Kasım 2026",
+    "hashtagler": [
+      "gercekmaliyet",
+      "akaryakit",
+      "benzin",
+      "motorin",
+      "ekonomi"
+    ],
+    "tiktok_aciklama": "1 Aralık'ta benzin ve motorine gelecek ÖTV zammı cebe kaça mal olacak? Fiyatlar güncelleniyor.",
+    "tiktok_hashtagler": [
+      "gercekmaliyet",
+      "benzin",
+      "zam",
+      "ekonomi",
+      "haber"
+    ],
+    "youtube_baslik": "Akaryakıtta 1 Aralık ÖTV Zammı: Benzin ve Motorin Ne Kadar Olacak? #11",
+    "youtube_aciklama": "1 Aralık 2026 tarihinde pompaya yansıyacak ÖTV artışlarıyla birlikte benzin ve motorin fiyatlarının güncel maliyetini hesapladık. Gerçek Maliyet serisinin 11. bölümü. Kaynaklar: Cumhuriyet, CNN Türk, Dünya Gazetesi (Kasım 2026 fiyatlarıyla).",
+    "youtube_etiketler": [
+      "akaryakıt zammı",
+      "benzin fiyatı",
+      "motorin fiyatı",
+      "ötv zammı",
+      "gerçek maliyet",
+      "aralık 2026"
+    ],
+    "yorum_sorusu": "Bu zam bütçenizi nasıl etkileyecek? Araç kullanmaya devam edebilecek misiniz?",
+    "alt_text": "Akaryakıtta 1 Aralık ÖTV zammı sonrası benzin 72.55 TL ve motorin 88.20 TL oluyor."
+  },
+  "durum": "reddedildi",
+  "red_nedeni": "4 denemede tüm kontrollerden geçemedi"
+}
