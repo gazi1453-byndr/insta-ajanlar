@@ -9,6 +9,7 @@ Gerekli ortam değişkenleri (GitHub Secrets):
 from __future__ import annotations
 
 import os
+import re
 import time
 from typing import Any
 
@@ -66,7 +67,10 @@ def _page_id() -> str:
 
 def _token() -> str:
     # yapıştırırken gelen boşluk, satır sonu ya da tırnaklar token'ı okunamaz yapıyor (kod 190)
-    t = (os.environ.get("IG_ACCESS_TOKEN") or "").strip().strip("\"'").strip()
+    raw = os.environ.get("IG_ACCESS_TOKEN") or ""
+    # Terminale yapıştırırken görünmez işaretler ([200~ gibi) da gelebiliyor: asıl token EAA ile başlar
+    m = re.search(r"EAA[A-Za-z0-9]+", raw)
+    t = m.group(0) if m else raw.strip().strip("\"'").strip()
     if not t:
         raise InstagramError("IG_ACCESS_TOKEN tanımlı değil")
     return t
